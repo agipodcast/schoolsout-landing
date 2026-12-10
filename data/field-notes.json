@@ -1,13 +1,55 @@
 {
-  "publication": "School's Out Field Notes",
-  "description": "A weekly companion to School's Out Saturdays. Practical signals, questions, and opportunities from the edge of school and work.",
-  "url": "https://schoolsout.agipodcast.ai/field-notes",
+  "publication": "Field Notes",
+  "description": "A weekly companion to AGI Podcast. Practical signals, questions, and opportunities from the edge of school and work.",
+  "url": "https://agipodcast.ai/field-notes",
   "author": "Jason Padgett",
-  "updated": "2026-10-16",
+  "updated": "2026-12-04",
   "issues": [
     {
+      "title": "Keep the hint in the record",
+      "url": "https://agipodcast.ai/field-notes/keep-the-hint-in-the-record/",
+      "date": "2026-12-04",
+      "description": "A three-adult café rehearsal and a short observation sheet for keeping the help beside the finished response."
+    },
+    {
+      "title": "Try it again with one thing changed",
+      "url": "https://agipodcast.ai/field-notes/try-it-again-with-one-thing-changed/",
+      "date": "2026-11-27",
+      "description": "A proposed educator-team rehearsal: keep the skill steady, change one condition, and inspect the second attempt."
+    },
+    {
+      "title": "Make room for the unanswered question",
+      "url": "https://agipodcast.ai/field-notes/make-room-for-the-unanswered-question/",
+      "date": "2026-11-20",
+      "description": "An educator-team rehearsal: identify the missing fact, ask a useful question, and revise when evidence arrives."
+    },
+    {
+      "title": "Two questions, one document set",
+      "url": "https://agipodcast.ai/field-notes/two-questions-one-document-set/",
+      "date": "2026-11-13",
+      "description": "A fictional club notice exercise about current instructions, useful history, and missing evidence."
+    },
+    {
+      "title": "Before the next AI training day.",
+      "url": "https://agipodcast.ai/field-notes/before-the-next-ai-training-day/",
+      "date": "2026-11-01",
+      "description": "Training day is the easy part. One practical signal, one thing to think about and one reply question for educators running AI professional development."
+    },
+    {
+      "title": "When the analogy becomes the answer",
+      "url": "https://agipodcast.ai/field-notes/when-the-analogy-becomes-the-answer/",
+      "date": "2026-10-30",
+      "description": "A small exercise in separating a useful comparison from a claim the evidence supports."
+    },
+    {
+      "title": "Keep the original question on the page.",
+      "url": "https://agipodcast.ai/field-notes/keep-the-original-question/",
+      "date": "2026-10-23",
+      "description": "Bring the starting question, the evidence and the next decision to the same page."
+    },
+    {
       "title": "What would count as progress?",
-      "url": "https://schoolsout.agipodcast.ai/field-notes/what-would-count-as-progress/",
+      "url": "https://agipodcast.ai/field-notes/what-would-count-as-progress/",
       "date": "2026-10-16",
       "description": "An OKR planning conversation about objectives, evidence and monthly commitments.",
       "readTime": "Explainer board"
@@ -15,7 +57,7 @@
     {
       "number": 9,
       "title": "Education 2040",
-      "url": "https://schoolsout.agipodcast.ai/field-notes-issue-9",
+      "url": "https://agipodcast.ai/field-notes-issue-9",
       "date": "2026-09-13",
       "description": "Four interactive classroom decision labs about AI, learning, governance and teacher judgment. Build a lesson experiment you can take back to school.",
       "readTime": "Interactive"
@@ -23,7 +65,7 @@
     {
       "number": 8,
       "title": "When Tier 2 Is Full, Look Upstream",
-      "url": "https://schoolsout.agipodcast.ai/field-notes-issue-8",
+      "url": "https://agipodcast.ai/field-notes-issue-8",
       "date": "2026-09-02",
       "description": "Notes from a day in Batesville about instructional coherence, better evidence, and the difference between giving educators more resources and giving them a usable way forward.",
       "readTime": "6 min"
@@ -31,7 +73,7 @@
     {
       "number": 7,
       "title": "The Age of Intelligence",
-      "url": "https://schoolsout.agipodcast.ai/field-notes-issue-7",
+      "url": "https://agipodcast.ai/field-notes-issue-7",
       "date": "2026-07-30",
       "description": "Two years of AI implementation conversations in education keep sorting into four buckets. The curriculum is missing from all four.",
       "readTime": "7 min"
@@ -39,7 +81,7 @@
     {
       "number": 6,
       "title": "The Staff-Room AI Test",
-      "url": "https://schoolsout.agipodcast.ai/field-notes-issue-6",
+      "url": "https://agipodcast.ai/field-notes-issue-6",
       "date": "2026-07-13",
       "description": "Give AI one job, one boundary, and one receipt. Then compare notes with another teacher.",
       "readTime": "3 min"
@@ -47,7 +89,7 @@
     {
       "number": 5,
       "title": "The Ants Are Tired",
-      "url": "https://schoolsout.agipodcast.ai/field-notes-issue-5",
+      "url": "https://agipodcast.ai/field-notes-issue-5",
       "date": "2026-06-24",
       "description": "A Bug's Life is accidentally a pretty good AI implementation movie. Not because AI is the villain. Because teachers are living inside the pressure system.",
       "readTime": "5 min"
@@ -55,7 +97,7 @@
     {
       "number": 4,
       "title": "The Receipt Is the Learning",
-      "url": "https://schoolsout.agipodcast.ai/field-notes-issue-4",
+      "url": "https://agipodcast.ai/field-notes-issue-4",
       "date": "2026-06-14",
       "description": "AI can help students finish the work. That does not mean it helped them learn the thing.",
       "readTime": "5 min"
@@ -63,7 +105,7 @@
     {
       "number": 3,
       "title": "The Greyed-Out Button",
-      "url": "https://schoolsout.agipodcast.ai/field-notes-issue-3",
+      "url": "https://agipodcast.ai/field-notes-issue-3",
       "date": "2026-06-07",
       "description": "Six hundred educators spent the day learning AI tools most of their students are not allowed to touch.",
       "readTime": "4 min"
@@ -71,7 +113,7 @@
     {
       "number": 2,
       "title": "Shared Language Is Not Enough",
-      "url": "https://schoolsout.agipodcast.ai/field-notes-issue-2",
+      "url": "https://agipodcast.ai/field-notes-issue-2",
       "date": "2026-05-13",
       "description": "Schools need shared definitions. A field guide for spotting critical thinking, communication, adaptability, and preparedness in actual student work, not just in mission statements.",
       "readTime": "6 min"
@@ -79,7 +121,7 @@
     {
       "number": 1,
       "title": "The Bridge Is the Assignment",
-      "url": "https://schoolsout.agipodcast.ai/field-notes-issue-1",
+      "url": "https://agipodcast.ai/field-notes-issue-1",
       "date": "2026-05-07",
       "description": "Access to AI is spreading fast. Readiness is something else. Students do not become ready because they can open a chatbot.",
       "readTime": "7 min"

@@ -1,1 +1,114 @@
+# Path canonicalization for the AGI Podcast static site.
+# One style: directories keep a trailing slash. Single documents do not,
+# and they never keep a .html suffix. Host redirects (schoolsout and www)
+# live in functions/_middleware.js. See REDIRECTS.md and LAUNCH.md.
+
 /networkTOOLS /network 301
+
+# Flat pages: no .html, no trailing slash
+/field-notes.html /field-notes 301
+/field-notes/ /field-notes 301
+/events.html /events 301
+/events/ /events 301
+/network.html /network 301
+/network/ /network 301
+/event-registration-privacy.html /event-registration-privacy 301
+/event-registration-privacy/ /event-registration-privacy 301
+/resources/notebooklm-guide.html /resources/notebooklm-guide 301
+/resources/notebooklm-guide/ /resources/notebooklm-guide 301
+
+# Directory indexes: trailing slash, no index.html
+/episodes /episodes/ 301
+/episodes/index.html /episodes/ 301
+/newsletter /newsletter/ 301
+/newsletter/index.html /newsletter/ 301
+/resources /resources/ 301
+/resources/index.html /resources/ 301
+/work-samples /work-samples/ 301
+/work-samples/index.html /work-samples/ 301
+/events/behind-the-cape /events/behind-the-cape/ 301
+/events/behind-the-cape/index.html /events/behind-the-cape/ 301
+
+# Episode hubs
+/episodes/you-cant-shape-what-you-wont-use.html /episodes/you-cant-shape-what-you-wont-use 301
+/episodes/you-cant-shape-what-you-wont-use/ /episodes/you-cant-shape-what-you-wont-use 301
+/episodes/from-tech-consumers-to-creators.html /episodes/from-tech-consumers-to-creators 301
+/episodes/from-tech-consumers-to-creators/ /episodes/from-tech-consumers-to-creators 301
+
+# Numbered Field Notes
+/field-notes-issue-1.html /field-notes-issue-1 301
+/field-notes-issue-1/ /field-notes-issue-1 301
+/field-notes-issue-2.html /field-notes-issue-2 301
+/field-notes-issue-2/ /field-notes-issue-2 301
+/field-notes-issue-3.html /field-notes-issue-3 301
+/field-notes-issue-3/ /field-notes-issue-3 301
+/field-notes-issue-4.html /field-notes-issue-4 301
+/field-notes-issue-4/ /field-notes-issue-4 301
+/field-notes-issue-5.html /field-notes-issue-5 301
+/field-notes-issue-5/ /field-notes-issue-5 301
+/field-notes-issue-6.html /field-notes-issue-6 301
+/field-notes-issue-6/ /field-notes-issue-6 301
+/field-notes-issue-7.html /field-notes-issue-7 301
+/field-notes-issue-7/ /field-notes-issue-7 301
+/field-notes-issue-8.html /field-notes-issue-8 301
+/field-notes-issue-8/ /field-notes-issue-8 301
+/field-notes-issue-9.html /field-notes-issue-9 301
+/field-notes-issue-9/ /field-notes-issue-9 301
+
+# Field Notes slug directories
+/field-notes/keep-the-hint-in-the-record /field-notes/keep-the-hint-in-the-record/ 301
+/field-notes/keep-the-hint-in-the-record/index.html /field-notes/keep-the-hint-in-the-record/ 301
+/field-notes/try-it-again-with-one-thing-changed /field-notes/try-it-again-with-one-thing-changed/ 301
+/field-notes/try-it-again-with-one-thing-changed/index.html /field-notes/try-it-again-with-one-thing-changed/ 301
+/field-notes/make-room-for-the-unanswered-question /field-notes/make-room-for-the-unanswered-question/ 301
+/field-notes/make-room-for-the-unanswered-question/index.html /field-notes/make-room-for-the-unanswered-question/ 301
+/field-notes/two-questions-one-document-set /field-notes/two-questions-one-document-set/ 301
+/field-notes/two-questions-one-document-set/index.html /field-notes/two-questions-one-document-set/ 301
+/field-notes/before-the-next-ai-training-day /field-notes/before-the-next-ai-training-day/ 301
+/field-notes/before-the-next-ai-training-day/index.html /field-notes/before-the-next-ai-training-day/ 301
+/field-notes/when-the-analogy-becomes-the-answer /field-notes/when-the-analogy-becomes-the-answer/ 301
+/field-notes/when-the-analogy-becomes-the-answer/index.html /field-notes/when-the-analogy-becomes-the-answer/ 301
+/field-notes/keep-the-original-question /field-notes/keep-the-original-question/ 301
+/field-notes/keep-the-original-question/index.html /field-notes/keep-the-original-question/ 301
+/field-notes/what-would-count-as-progress /field-notes/what-would-count-as-progress/ 301
+/field-notes/what-would-count-as-progress/index.html /field-notes/what-would-count-as-progress/ 301
+/field-notes/vendor-meeting-simulator /field-notes/vendor-meeting-simulator/ 301
+/field-notes/vendor-meeting-simulator/index.html /field-notes/vendor-meeting-simulator/ 301
+
+# Newsletter slug directories
+/newsletter/give-the-agent-a-stopping-point /newsletter/give-the-agent-a-stopping-point/ 301
+/newsletter/give-the-agent-a-stopping-point/index.html /newsletter/give-the-agent-a-stopping-point/ 301
+/newsletter/who-keeps-the-answer-current /newsletter/who-keeps-the-answer-current/ 301
+/newsletter/who-keeps-the-answer-current/index.html /newsletter/who-keeps-the-answer-current/ 301
+/newsletter/start-where-the-work-already-lives /newsletter/start-where-the-work-already-lives/ 301
+/newsletter/start-where-the-work-already-lives/index.html /newsletter/start-where-the-work-already-lives/ 301
+/newsletter/surfing-the-gap /newsletter/surfing-the-gap/ 301
+/newsletter/surfing-the-gap/index.html /newsletter/surfing-the-gap/ 301
+/newsletter/who-accepts-the-work /newsletter/who-accepts-the-work/ 301
+/newsletter/who-accepts-the-work/index.html /newsletter/who-accepts-the-work/ 301
+/newsletter/agree-on-the-outcome-then-delegate /newsletter/agree-on-the-outcome-then-delegate/ 301
+/newsletter/agree-on-the-outcome-then-delegate/index.html /newsletter/agree-on-the-outcome-then-delegate/ 301
+/newsletter/doomer-or-zoomer /newsletter/doomer-or-zoomer/ 301
+/newsletter/doomer-or-zoomer/index.html /newsletter/doomer-or-zoomer/ 301
+
+# Numbered newsletter editions
+/newsletter/editions/working-artifact-001.html /newsletter/editions/working-artifact-001 301
+/newsletter/editions/working-artifact-001/ /newsletter/editions/working-artifact-001 301
+/newsletter/editions/edition-001.html /newsletter/editions/edition-001 301
+/newsletter/editions/edition-001/ /newsletter/editions/edition-001 301
+/newsletter/editions/edition-002.html /newsletter/editions/edition-002 301
+/newsletter/editions/edition-002/ /newsletter/editions/edition-002 301
+/newsletter/editions/edition-003.html /newsletter/editions/edition-003 301
+/newsletter/editions/edition-003/ /newsletter/editions/edition-003 301
+/newsletter/editions/edition-004.html /newsletter/editions/edition-004 301
+/newsletter/editions/edition-004/ /newsletter/editions/edition-004 301
+/newsletter/editions/edition-005.html /newsletter/editions/edition-005 301
+/newsletter/editions/edition-005/ /newsletter/editions/edition-005 301
+/newsletter/editions/edition-006.html /newsletter/editions/edition-006 301
+/newsletter/editions/edition-006/ /newsletter/editions/edition-006 301
+/newsletter/editions/edition-007.html /newsletter/editions/edition-007 301
+/newsletter/editions/edition-007/ /newsletter/editions/edition-007 301
+/newsletter/editions/edition-008.html /newsletter/editions/edition-008 301
+/newsletter/editions/edition-008/ /newsletter/editions/edition-008 301
+/newsletter/editions/edition-009.html /newsletter/editions/edition-009 301
+/newsletter/editions/edition-009/ /newsletter/editions/edition-009 301

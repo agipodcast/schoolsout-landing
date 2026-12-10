@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate the static Schools Out public surface before deployment."""
+"""Validate the static AGI Podcast public surface before deployment."""
 
 from __future__ import annotations
 
@@ -15,7 +15,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-PUBLIC_HOSTS = {"agipodcast.ai", "schoolsout.agipodcast.ai"}
+PUBLIC_HOSTS = {"agipodcast.ai"}
 DEAD_FIELD_NOTES_FORM = "2rc7ZgrJeSQm9geAkrYbj6Aq51dop"
 FIELD_NOTES_FORM_ID = "3fbae9ad-3525-46c4-aeaf-460d6fac64ca"
 CONTACT_FORM_ID = "172rws_4LT7CcG4mtdk137w41aedp"
@@ -207,16 +207,31 @@ def validate_public_metadata() -> None:
         element.text or ""
         for element in sitemap.getroot().iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")
     ]
-    redirected = [url for url in locations if not url.startswith("https://schoolsout.agipodcast.ai/")]
-    if redirected:
-        fail(f"sitemap contains non-canonical URLs: {', '.join(redirected)}")
+    off_host = [url for url in locations if not url.startswith("https://agipodcast.ai/")]
+    if off_host:
+        fail(f"sitemap contains non-canonical URLs: {', '.join(off_host)}")
 
-    old_canonical_pattern = re.compile(
-        r'(?:rel="canonical" href|property="og:url" content)="https://agipodcast\.ai/'
+    schoolsout_pattern = re.compile(r"schoolsout\.agipodcast\.ai", re.I)
+    retired_name = re.compile(
+        r"School[’']s Out|Schools Out|Weekly Blitz|Data Bytes|Humans in the Loop",
+        re.I,
     )
-    for path in ROOT.rglob("*.html"):
-        if old_canonical_pattern.search(path.read_text(encoding="utf-8")):
-            fail(f"{path.relative_to(ROOT)} declares the redirecting apex as canonical/og:url")
+    allowed_host_files = {
+        ROOT / "functions" / "_middleware.js",
+        ROOT / "_redirects",
+        ROOT / "LAUNCH.md",
+        ROOT / "REDIRECTS.md",
+    }
+    for path in ROOT.rglob("*"):
+        if not path.is_file() or path.suffix.lower() not in {".html", ".json", ".txt", ".xml", ".js"}:
+            continue
+        if path in allowed_host_files:
+            continue
+        text = path.read_text(encoding="utf-8")
+        if schoolsout_pattern.search(text):
+            fail(f"{path.relative_to(ROOT)} still points at schoolsout.agipodcast.ai")
+        if retired_name.search(text):
+            fail(f"{path.relative_to(ROOT)} still uses a retired show name")
 
 
 def validate_forms_and_pdf() -> None:

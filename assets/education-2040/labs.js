@@ -124,7 +124,7 @@ document.querySelectorAll('#rubric select').forEach(el=>el.addEventListener('cha
 document.querySelectorAll('#governance-checks input').forEach(el=>el.addEventListener('change',updateGovernance));$('governance-shock').addEventListener('change',updateGovernance);$('coach-situation').addEventListener('change',updateCoach);$('coach-return').addEventListener('change',updateCoach);
 document.querySelectorAll('.lesson-form input,.lesson-form textarea').forEach(el=>el.addEventListener('input',updatePlan));
 $('download-plan').addEventListener('click',()=>{
- const text=`School's Out Field Notes / Education 2040\n${$('plan-title').textContent}\n\n${planBlocks().map(([title,body])=>`${title}\n${body}`).join('\n\n')}\n\nAuthored planning examples, not an assessment of students.\nhttps://schoolsout.agipodcast.ai/field-notes-issue-9\n`;
+ const text=`Field Notes / Education 2040\n${$('plan-title').textContent}\n\n${planBlocks().map(([title,body])=>`${title}\n${body}`).join('\n\n')}\n\nAuthored planning examples, not an assessment of students.\nhttps://agipodcast.ai/field-notes-issue-9\n`;
  const url=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='education-2040-lesson-plan.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);$('plan-status').textContent='Your plan download has been requested. Check your browser downloads to keep the text file.';
 });
 $('print-plan').addEventListener('click',()=>window.print());
