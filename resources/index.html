@@ -3,481 +3,101 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Resources | Schools Out Saturdays</title>
-  <meta name="description" content="Free, practical AI resources for educators from Schools Out Saturdays and the AGI Podcast network. Guides and tools for classroom planning.">
-  <meta property="og:title" content="Resources | Schools Out Saturdays">
-  <meta property="og:description" content="Free, practical AI resources for educators from Schools Out Saturdays and the AGI Podcast network. Guides and tools for classroom planning.">
+  <title>Resources | AGI Podcast</title>
+  <meta name="description" content="Free, practical AI resources for educators from AGI Podcast. Guides and tools for classroom planning.">
+  <link rel="canonical" href="https://agipodcast.ai/resources/">
+  <meta property="og:title" content="Resources | AGI Podcast">
+  <meta property="og:description" content="Free, practical AI resources for educators from AGI Podcast. Guides and tools for classroom planning.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://schoolsout.agipodcast.ai/resources/">
-  <meta property="og:image" content="https://schoolsout.agipodcast.ai/schools-out-logo.png">
-  <link rel="canonical" href="https://schoolsout.agipodcast.ai/resources/">
-
+  <meta property="og:site_name" content="AGI Podcast">
+  <meta property="og:url" content="https://agipodcast.ai/resources/">
+  <meta property="og:image" content="https://agipodcast.ai/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://agipodcast.ai/assets/og.png">
+  <meta name="theme-color" content="#090b10">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@500;600;700&display=swap" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@500;600;700&display=swap" rel="stylesheet"></noscript>
-
-  <style>
-    :root {
-      --navy: #0f1729;
-      --navy-soft: #17213a;
-      --navy-card: #1a2342;
-      --gold: #f5b800;
-      --gold-soft: #ffd96a;
-      --cream: #f7f0df;
-      --cream-soft: #e8deca;
-      --muted: #b8c0d4;
-      --line: rgba(247, 240, 223, 0.16);
-      --shadow: 0 28px 80px rgba(0, 0, 0, 0.28);
-      --max-width: 1120px;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      font-size: 18px;
-      line-height: 1.65;
-      color: var(--cream);
-      background:
-        radial-gradient(circle at 82% 10%, rgba(245, 184, 0, 0.13), transparent 34%),
-        linear-gradient(180deg, var(--navy), #10182b 50%, #0d1425);
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    p {
-      margin: 0;
-    }
-
-    img {
-      display: block;
-      max-width: 100%;
-    }
-
-    .wrap {
-      width: min(var(--max-width), calc(100% - 40px));
-      margin: 0 auto;
-    }
-
-    header {
-      padding: 28px 0;
-      border-bottom: 1px solid var(--line);
-      background: rgba(15, 23, 41, 0.82);
-      backdrop-filter: blur(12px);
-      position: sticky;
-      top: 0;
-      z-index: 20;
-    }
-
-    .nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 24px;
-    }
-
-    .brand {
-      font-family: "Lora", Georgia, serif;
-      font-size: 24px;
-      font-weight: 700;
-      letter-spacing: -0.03em;
-      color: var(--cream);
-      white-space: nowrap;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      flex-wrap: wrap;
-      justify-content: flex-end;
-    }
-
-    .nav-link {
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--cream-soft);
-      border: 1px solid var(--line);
-      padding: 9px 15px;
-      border-radius: 999px;
-      background: rgba(247, 240, 223, 0.02);
-    }
-
-    .nav-link:hover {
-      border-color: rgba(245, 184, 0, 0.55);
-      color: var(--gold-soft);
-      background: rgba(247, 240, 223, 0.05);
-    }
-
-    .nav-link.active {
-      background: var(--gold);
-      border-color: var(--gold);
-      color: #111827;
-    }
-
-    main {
-      overflow: hidden;
-    }
-
-    section {
-      padding: 76px 0;
-      border-top: 1px solid var(--line);
-    }
-
-    .top-section {
-      padding: 86px 0 72px;
-      border-top: none;
-    }
-
-    .eyebrow,
-    .section-kicker {
-      color: var(--gold);
-      font-weight: 800;
-      font-size: 14px;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-    }
-
-    .eyebrow {
-      margin-bottom: 18px;
-    }
-
-    .section-kicker {
-      margin-bottom: 14px;
-    }
-
-    h1,
-    h2,
-    h3 {
-      font-family: "Lora", Georgia, serif;
-      letter-spacing: -0.045em;
-      line-height: 1.05;
-      color: var(--cream);
-      margin: 0;
-    }
-
-    h1 {
-      font-size: clamp(46px, 7vw, 84px);
-      max-width: 780px;
-      line-height: 1.02;
-    }
-
-    h2 {
-      font-size: clamp(34px, 4.6vw, 56px);
-      margin-bottom: 18px;
-    }
-
-    h3 {
-      font-size: clamp(27px, 3vw, 36px);
-      margin-bottom: 10px;
-    }
-
-    .intro-copy {
-      color: var(--cream-soft);
-      max-width: 720px;
-      margin-top: 28px;
-      font-size: 20px;
-      line-height: 1.7;
-    }
-
-    .button-row {
-      margin-top: 30px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-    }
-
-    .button {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 52px;
-      padding: 13px 22px;
-      border-radius: 999px;
-      font-weight: 800;
-      font-size: 16px;
-      transition: transform 160ms ease, border-color 160ms ease, background 160ms ease;
-    }
-
-    .button:hover {
-      transform: translateY(-1px);
-    }
-
-    .button-primary {
-      background: var(--gold);
-      color: #111827;
-      box-shadow: 0 18px 42px rgba(245, 184, 0, 0.22);
-    }
-
-    .button-primary:hover {
-      background: #ffc826;
-    }
-
-    .button-secondary {
-      border: 1px solid var(--line);
-      color: var(--cream);
-      background: rgba(247, 240, 223, 0.05);
-    }
-
-    .button-secondary:hover {
-      border-color: rgba(245, 184, 0, 0.55);
-      color: var(--gold-soft);
-      background: rgba(247, 240, 223, 0.08);
-    }
-
-    .resource-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 22px;
-      margin-top: 34px;
-    }
-
-    .resource-card {
-      padding: 40px;
-      border: 1px solid var(--line);
-      border-radius: 30px;
-      background: rgba(247, 240, 223, 0.06);
-      box-shadow: var(--shadow);
-      display: flex;
-      flex-direction: column;
-    }
-
-    .resource-tag {
-      display: inline-block;
-      color: var(--gold-soft);
-      font-size: 14px;
-      font-weight: 800;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      margin-bottom: 14px;
-    }
-
-    .resource-description {
-      color: var(--cream-soft);
-      font-size: 18px;
-      line-height: 1.65;
-      flex: 1;
-    }
-
-    .subscribe-box {
-      display: grid;
-      grid-template-columns: 1fr auto;
-      gap: 30px;
-      align-items: center;
-      padding: 34px;
-      border: 1px solid var(--line);
-      border-radius: 30px;
-      background: rgba(247, 240, 223, 0.05);
-      box-shadow: var(--shadow);
-    }
-
-    .subscribe-copy {
-      color: var(--cream-soft);
-      max-width: 680px;
-    }
-
-    .subscribe-copy .quiet-link {
-      color: var(--cream-soft);
-      text-decoration: underline;
-      text-decoration-color: rgba(245, 184, 0, 0.5);
-      text-underline-offset: 4px;
-    }
-
-    footer {
-      padding: 40px 0;
-      border-top: 1px solid var(--line);
-      color: var(--muted);
-      font-size: 15px;
-    }
-
-    .footer-row {
-      display: flex;
-      justify-content: space-between;
-      gap: 20px;
-      align-items: center;
-      flex-wrap: wrap;
-    }
-
-    .footer-brand {
-      color: var(--cream);
-      font-weight: 800;
-    }
-
-    .footer-link {
-      color: var(--cream-soft);
-      text-decoration: underline;
-      text-decoration-color: rgba(245, 184, 0, 0.5);
-      text-underline-offset: 4px;
-    }
-
-    @media (max-width: 768px) {
-      body {
-        font-size: 18px;
-      }
-
-      .wrap {
-        width: min(100% - 28px, var(--max-width));
-      }
-
-      header {
-        padding: 20px 0;
-      }
-
-      .nav {
-        align-items: flex-start;
-      }
-
-      .brand {
-        font-size: 21px;
-      }
-
-      .nav-links {
-        gap: 8px;
-      }
-
-      .nav-link {
-        padding: 8px 12px;
-        font-size: 14px;
-      }
-
-      .top-section {
-        padding: 56px 0 54px;
-      }
-
-      section {
-        padding: 56px 0;
-      }
-
-      .resource-card {
-        padding: 26px;
-        border-radius: 26px;
-      }
-
-      .resource-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .subscribe-box {
-        grid-template-columns: 1fr;
-        padding: 26px;
-        border-radius: 26px;
-      }
-
-      .button {
-        width: 100%;
-      }
-
-      .button-row {
-        width: 100%;
-      }
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
 </head>
-
 <body>
-  <header>
+  <a class="gear-bar" href="https://vibecodergear.com">Vibe Coder Gear is open. <strong>Shop the tees.</strong></a>
+  <header class="site-header">
     <div class="wrap nav">
-      <a class="brand" href="/" aria-label="Schools Out Saturdays home">Schools Out Saturdays</a>
-      <div class="nav-links">
-        <a class="nav-link" href="/#listen">Listen</a>
-        <a class="nav-link" href="/field-notes">Field Notes</a>
-        <a class="nav-link" href="/newsletter/">No-Code CAIO</a>
-        <a class="nav-link" href="/events">Events</a>
-        <a class="nav-link active" href="/resources/" aria-current="page">Resources</a>
-        <a class="nav-link" href="/network">Network</a>
-        <a class="nav-link" href="https://share-na2.hsforms.com/172rws_4LT7CcG4mtdk137w41aedp" target="_blank" rel="noopener noreferrer">Get in Touch</a>
-      </div>
+      <a class="brand" href="/">AGI <span>Podcast</span></a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="/#listen">Listen</a>
+        <a href="/episodes/">Episodes</a>
+        <a href="/field-notes">Field Notes</a>
+        <a href="/newsletter/">No-Code CAIO</a>
+        <a href="/events">Events</a>
+        <a href="/resources/" aria-current="page">Resources</a>
+        <a href="/network">Network</a>
+        <a class="nav-gear" href="https://vibecodergear.com">Gear</a>
+        <a href="https://share-na2.hsforms.com/172rws_4LT7CcG4mtdk137w41aedp">Get in Touch</a>
+      </nav>
     </div>
   </header>
-
   <main>
-    <section class="top-section" aria-labelledby="page-title">
+    <section class="hero">
       <div class="wrap">
-        <div class="eyebrow">Free resources</div>
+        <p class="eyebrow">Free resources</p>
         <h1 id="page-title">Tools you can use Monday morning.</h1>
-        <p class="intro-copy">
-          Practical resources from Schools Out Saturdays and the AGI Podcast network, built for educators. The guides below are free to read. The Learning Lab may require a login. Take what helps, share it with a colleague, and tell us what you need next.
-        </p>
+        <p class="lede">Practical resources from AGI Podcast, built for educators. The guides below are free to read. The Learning Lab may require a login. Take what helps, share it with a colleague, and tell us what you need next.</p>
       </div>
     </section>
-
     <section aria-labelledby="resources-title">
       <div class="wrap">
-        <div class="section-kicker">Available now</div>
-        <h2 id="resources-title">Start here.</h2>
-
-        <div class="resource-grid">
-          <div class="resource-card">
-            <span class="resource-tag">Guide</span>
+        <p class="eyebrow">Available now</p>
+        <h2 class="section-title" id="resources-title">Start here.</h2>
+        <div class="cards">
+          <article class="card">
+            <small>Guide</small>
             <h3>NotebookLM Guide for Educators</h3>
-            <p class="resource-description">
-              A Monday-morning guide to NotebookLM: pick a goal, add focused sources, copy a starter prompt, and review before you share. Includes an interactive guide and a printable PDF.
-            </p>
-            <div class="button-row">
-              <a class="button button-primary" href="/resources/notebooklm-guide">Open the guide</a>
-              <a class="button button-secondary" href="/resources/notebooklm-guide.pdf">Download PDF</a>
+            <p>A Monday-morning guide to NotebookLM: pick a goal, add focused sources, copy a starter prompt, and review before you share. Includes an interactive guide and a printable PDF.</p>
+            <div class="actions">
+              <a class="button button-signal" href="/resources/notebooklm-guide">Open the guide</a>
+              <a class="button button-ghost" href="/resources/notebooklm-guide.pdf">Download PDF</a>
             </div>
-          </div>
-
-          <div class="resource-card">
-            <span class="resource-tag">Indiana implementation series</span>
+          </article>
+          <article class="card">
+            <small>Indiana implementation series</small>
             <h3>AI District Implementation Spotlights</h3>
-            <p class="resource-description">
-              Practical examples and implementation lessons from Indiana school districts moving AI policy, planning, and educator support into practice.
-            </p>
-            <div class="button-row">
-              <a class="button button-primary" href="https://inlearninglab.com/collections/artificial-intelligence-ai-district-implementation-spotlight-series" target="_blank" rel="noopener noreferrer">Explore the series</a>
+            <p>Practical examples and implementation lessons from Indiana school districts moving AI policy, planning, and educator support into practice.</p>
+            <div class="actions">
+              <a class="button button-signal" href="https://inlearninglab.com/collections/artificial-intelligence-ai-district-implementation-spotlight-series">Explore the series</a>
             </div>
-          </div>
-
-          <div class="resource-card">
-            <span class="resource-tag">Learning Lab resource</span>
+          </article>
+          <article class="card">
+            <small>Learning Lab resource</small>
             <h3>Indiana Learning Lab AI Resource</h3>
-            <p class="resource-description">
-              A Learning Lab resource for Indiana educators exploring AI implementation, planning, and educator support. Login may be required.
-            </p>
-            <div class="button-row">
-              <a class="button button-primary" href="https://inlearninglab.com/resources/artificial-intelligence-ai-spotlight-richmond-community-schools?collection=artificial-intelligence-ai-district-implementation-spotlight-series" target="_blank" rel="noopener noreferrer">Open in Learning Lab</a>
+            <p>A Learning Lab resource for Indiana educators exploring AI implementation, planning, and educator support. Login may be required.</p>
+            <div class="actions">
+              <a class="button button-signal" href="https://inlearninglab.com/resources/artificial-intelligence-ai-spotlight-richmond-community-schools?collection=artificial-intelligence-ai-district-implementation-spotlight-series">Open in Learning Lab</a>
             </div>
-          </div>
+          </article>
         </div>
       </div>
     </section>
-
-    <section aria-labelledby="subscribe-title">
-      <div class="wrap subscribe-box">
+    <section class="band">
+      <div class="wrap listen-row">
         <div>
-          <div class="section-kicker">Stay in the loop</div>
-          <h2 id="subscribe-title">Get new resources as they ship.</h2>
-          <p class="subscribe-copy">
-            New resources land in Field Notes first, our weekly note for educators. You can also browse past issues at <a class="quiet-link" href="/field-notes">Field Notes</a>.
-          </p>
+          <p class="eyebrow">Stay in the loop</p>
+          <h2 class="section-title">Get new resources as they ship.</h2>
+          <p class="lede">New resources land in Field Notes first, the weekly note for educators.</p>
         </div>
-
-        <div class="button-row">
-          <a class="button button-primary" href="/#subscribe">Subscribe to Field Notes</a>
+        <div class="actions">
+          <a class="button button-signal" href="/#subscribe">Subscribe to Field Notes</a>
+          <a class="button button-ghost" href="/field-notes">Browse Field Notes</a>
         </div>
       </div>
     </section>
   </main>
-
-  <footer>
+  <footer class="site-footer">
     <div class="wrap footer-row">
-      <div>
-        <span class="footer-brand">AGI Podcast</span>
-        <span> © 2026</span>
-      </div>
-      <a class="footer-link" href="https://agipodcast.ai">agipodcast.ai</a>
+      <div><strong>AGI Podcast</strong> · © 2027</div>
+      <a href="https://agipodcast.ai/">agipodcast.ai</a>
     </div>
   </footer>
 </body>

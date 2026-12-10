@@ -1,0 +1,87 @@
+/* Shared 2027 chrome for pages that keep their own article layout. */
+:root {
+  --navy: #090b10;
+  --navy-soft: #12151c;
+  --navy-card: #171b24;
+  --gold: #e2ff4d;
+  --gold-soft: #f3ffb0;
+  --cream: #f6f3ea;
+  --cream-soft: #d9d3c6;
+  --muted: #b7b1a6;
+  --line: rgba(246, 243, 234, 0.16);
+}
+body {
+  font-family: "Outfit", system-ui, sans-serif;
+  background: #090b10 !important;
+  color: #f6f3ea;
+}
+h1, h2, h3, .ep-title, .brand, .brand strong {
+  font-family: "Syne", system-ui, sans-serif;
+  letter-spacing: -0.04em;
+}
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: rgba(9, 11, 16, 0.92) !important;
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(246, 243, 234, 0.14) !important;
+}
+.site-header .wrap.nav, .site-header .nav {
+  max-width: 1120px;
+  margin: 0 auto;
+  width: min(1120px, calc(100% - 40px));
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 18px;
+  padding: 14px 0;
+}
+.site-header .brand {
+  font-weight: 800;
+  font-size: 22px;
+  color: #f6f3ea;
+  text-decoration: none;
+  display: inline-flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  white-space: nowrap;
+  gap: 8px;
+  align-items: baseline;
+}
+.site-header .brand span { color: #e2ff4d; font-size: 22px; }
+.site-header .nav-links { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.site-header .nav-links a {
+  color: #b7b1a6;
+  background: transparent;
+  font-size: 14px;
+  font-weight: 650;
+  padding: 8px 10px;
+  border-radius: 999px;
+  text-decoration: none;
+}
+.site-header .nav-links a[aria-current="page"],
+.site-header .nav-links a.active {
+  background: #e2ff4d;
+  color: #14160c;
+}
+.site-header .nav-gear { background: #ff4d2e !important; color: #fff8f5 !important; }
+.ep-card {
+  background: rgba(246, 243, 234, 0.04) !important;
+  border-color: rgba(246, 243, 234, 0.14) !important;
+}
+.ep-card.featured {
+  background: linear-gradient(160deg, rgba(226, 255, 77, 0.14), rgba(23, 27, 36, 0.9)) !important;
+  border-color: rgba(226, 255, 77, 0.4) !important;
+}
+.page-head .kicker, .episode-eyebrow { color: #e2ff4d !important; }
+.card-link.primary, a.primary, .button.primary {
+  background: #e2ff4d !important;
+  color: #14160c !important;
+  border-color: #e2ff4d !important;
+}
+.site-footer { border-top: 1px solid rgba(246, 243, 234, 0.14); }
+@media (max-width: 720px) {
+  .site-header .wrap.nav, .site-header .nav { width: min(1120px, calc(100% - 28px)); }
+}

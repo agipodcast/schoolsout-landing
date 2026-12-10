@@ -1,14 +1,14 @@
 {
-  "show": "School's Out Saturdays",
-  "description": "A podcast for educators making sense of AI without turning school into a tech circus. Preparing students for their future, not our past. Part of the AGI Podcast network.",
-  "url": "https://schoolsout.agipodcast.ai/",
+  "show": "AGI Podcast",
+  "description": "A podcast for educators making sense of AI without turning school into a tech circus. Preparing students for their future, not our past. Part of the AGI Podcast.",
+  "url": "https://agipodcast.ai/",
   "host": "Jason Padgett",
   "playlist": "https://www.youtube.com/playlist?list=PLBeGVU933EaEQeGMLi4Vk6D-bXUutguAe",
   "updated": "2026-09-26",
   "episodeCount": 52,
   "episodes": [
     {
-      "title": "When You See Us, You Can Be Us | Linda Calvin | AGI School’s Out Saturdays",
+      "title": "When You See Us, You Can Be Us | Linda Calvin",
       "date": "2026-09-26",
       "youtube": "https://www.youtube.com/watch?v=qt1jHuJKxug",
       "spotify": "https://open.spotify.com/episode/3KgYaPI37dM1LetnSLMoRx",
@@ -45,7 +45,7 @@
         "student-work"
       ],
       "summary": "Alexander Kutulas and Jason Padgett dig into agency, real-world experience, student creativity, and the skills that matter when the technical floor keeps rising.",
-      "hub": "https://schoolsout.agipodcast.ai/episodes/from-tech-consumers-to-creators"
+      "hub": "https://agipodcast.ai/episodes/from-tech-consumers-to-creators"
     },
     {
       "title": "Marketing in an AI World: The Skills Students Still Need to Build",
@@ -181,7 +181,7 @@
         "adoption"
       ],
       "summary": "IU's Anne Leftwich on why AI holdouts forfeit their seat at the table, GenAI 101 for everyone, and why K-12 bans fail like abstinence-only everything.",
-      "hub": "https://schoolsout.agipodcast.ai/episodes/you-cant-shape-what-you-wont-use"
+      "hub": "https://agipodcast.ai/episodes/you-cant-shape-what-you-wont-use"
     },
     {
       "title": "Student-Led AI in Schools: Richmond Tech Team on MagicSchool, AI Literacy & Future Jobs",
@@ -580,7 +580,7 @@
       "summary": "Launch episode: Ivy Tech Lafayette Vice Chancellor Brooklyn Burton on AI-driven workforce and economic development."
     },
     {
-      "title": "AGI - School's Out Saturdays PRE-LAUNCH PEP-RALLY (Episode 25)",
+      "title": "AGI Podcast PRE-LAUNCH PEP-RALLY (Episode 25)",
       "date": "2025-08-30",
       "youtube": "https://www.youtube.com/watch?v=BJ9VPZggdbI",
       "topics": [

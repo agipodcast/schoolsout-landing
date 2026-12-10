@@ -3,531 +3,136 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Field Notes | School's Out Saturdays</title>
-  <meta name="description" content="School's Out Field Notes is a weekly companion for educators, with practical signals, questions, and opportunities from the edge of school and work.">
-  <meta property="og:title" content="Field Notes | School's Out Saturdays">
+  <title>Field Notes | AGI Podcast</title>
+  <meta name="description" content="Field Notes is a weekly companion to AGI Podcast, with practical signals, questions, and opportunities from the edge of school and work.">
+  <meta property="og:title" content="Field Notes | AGI Podcast">
   <meta property="og:description" content="A weekly companion for educators making sense of AI without turning school into a tech circus.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://schoolsout.agipodcast.ai/field-notes">
-  <meta property="og:image" content="https://schoolsout.agipodcast.ai/field-notes-header.png">
-  <link rel="canonical" href="https://schoolsout.agipodcast.ai/field-notes">
+  <meta property="og:site_name" content="AGI Podcast">
+  <meta property="og:url" content="https://agipodcast.ai/field-notes">
+  <meta property="og:image" content="https://agipodcast.ai/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://agipodcast.ai/assets/og.png">
+  <link rel="canonical" href="https://agipodcast.ai/field-notes">
+  <meta name="theme-color" content="#090b10">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
   <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-
-    body {
-      font-family: 'Inter', sans-serif;
-      background: #0f1729;
-      color: #f5f0e1;
-      line-height: 1.6;
-    }
-
-    a { color: inherit; text-decoration: none; }
-
-    nav {
-      padding: 24px 48px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px solid rgba(245, 240, 225, 0.1);
-    }
-
-    nav .brand {
-      font-family: 'Lora', serif;
-      font-size: 22px;
-      font-weight: 600;
-      color: #f5f0e1;
-      flex: 0 0 auto;
-    }
-
-    nav .brand small {
-      display: block;
-      font-family: 'Inter', sans-serif;
-      font-size: 12px;
-      font-weight: 400;
-      color: rgba(245, 240, 225, 0.6);
-      margin-top: 2px;
-    }
-
-    nav ul {
-      list-style: none;
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      flex-wrap: wrap;
-      justify-content: flex-end;
-    }
-
-    nav ul li {
-      flex: 0 0 auto;
-    }
-
-    nav ul a {
-      display: block;
-      padding: 10px 20px;
-      border: 1px solid rgba(245, 240, 225, 0.2);
-      border-radius: 999px;
-      font-size: 14px;
-      line-height: 1.2;
-      white-space: nowrap;
-      transition: all 0.2s;
-    }
-
-    nav ul a:hover,
-    nav ul a.active {
-      background: #f5b800;
-      color: #0f1729;
-      border-color: #f5b800;
-    }
-
-    .header-banner {
-      max-width: 1200px;
-      margin: 48px auto 0;
-      padding: 0 48px;
-    }
-
-    .header-banner img {
-      width: 100%;
-      height: auto;
-      border-radius: 16px;
-      border: 1px solid rgba(245, 184, 0, 0.2);
-      display: block;
-    }
-
-    .intro {
-      max-width: 900px;
-      margin: 56px auto 64px;
-      padding: 0 48px;
-      text-align: center;
-    }
-
-    .intro p {
-      font-family: 'Lora', serif;
-      font-size: 22px;
-      line-height: 1.5;
-      color: rgba(245, 240, 225, 0.9);
-      font-style: italic;
-    }
-
-    .intro .subscribe-link {
-      display: inline-flex;
-      align-items: center;
-      margin-top: 24px;
-      padding: 13px 24px;
-      border-radius: 999px;
-      background: #f5b800;
-      color: #0f1729;
-      font-size: 16px;
-      font-weight: 700;
-      font-style: normal;
-    }
-
-    .featured {
-      max-width: 1200px;
-      margin: 0 auto 80px;
-      padding: 0 48px;
-    }
-
-    .section-label {
-      font-family: 'Inter', sans-serif;
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      color: #f5b800;
-      text-align: center;
-      margin-bottom: 32px;
-    }
-
-    .featured-card {
-      background: linear-gradient(135deg, #1a2540 0%, #0f1729 100%);
-      border: 1px solid rgba(245, 184, 0, 0.3);
-      border-radius: 16px;
-      padding: 56px;
-      transition: transform 0.2s, border-color 0.2s;
-      display: block;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .featured-card::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 4px;
-      background: linear-gradient(90deg, #f5b800 0%, #d49a00 100%);
-    }
-
-    .featured-card:hover {
-      border-color: #f5b800;
-      transform: translateY(-2px);
-    }
-
-    .featured-card .latest-tag {
-      display: inline-block;
-      background: #f5b800;
-      color: #0f1729;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      padding: 6px 14px;
-      border-radius: 4px;
-      margin-bottom: 24px;
-    }
-
-    .featured-card .issue-number {
-      font-family: 'Lora', serif;
-      font-style: italic;
-      color: rgba(245, 184, 0, 0.9);
-      font-size: 16px;
-      margin-bottom: 12px;
-    }
-
-    .featured-card h2 {
-      font-family: 'Lora', serif;
-      font-size: 48px;
-      font-weight: 700;
-      line-height: 1.1;
-      margin-bottom: 24px;
-    }
-
-    .featured-card .summary {
-      font-size: 19px;
-      line-height: 1.55;
-      color: rgba(245, 240, 225, 0.85);
-      max-width: 720px;
-      margin-bottom: 36px;
-    }
-
-    .featured-card .read-more {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      color: #f5b800;
-      font-weight: 600;
-      font-size: 17px;
-      padding: 14px 28px;
-      border: 2px solid #f5b800;
-      border-radius: 999px;
-      transition: all 0.2s;
-    }
-
-    .featured-card:hover .read-more {
-      background: #f5b800;
-      color: #0f1729;
-    }
-
-    .archive {
-      max-width: 1200px;
-      margin: 0 auto 96px;
-      padding: 0 48px;
-    }
-
-    .resources {
-      max-width: 1200px;
-      margin: 0 auto 96px;
-      padding: 0 48px;
-    }
-
-    .resources-intro {
-      max-width: 760px;
-      margin: -12px auto 30px;
-      text-align: center;
-      color: rgba(245, 240, 225, 0.75);
-    }
-
-    .resource-grid {
+    .archive { display: grid; gap: 12px; }
+    .archive a {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 24px;
+      grid-template-columns: 220px 1fr;
+      gap: 18px;
+      padding: 18px 0;
+      border-top: 1px solid var(--line);
+      align-items: baseline;
     }
-
-    .resource-card {
-      background: rgba(245, 184, 0, 0.08);
-      border: 1px solid rgba(245, 184, 0, 0.3);
-      border-radius: 12px;
-      padding: 30px;
-      transition: all 0.2s;
-    }
-
-    .resource-card:hover {
-      background: rgba(245, 184, 0, 0.13);
-      border-color: #f5b800;
-      transform: translateY(-2px);
-    }
-
-    .resource-card .resource-type {
-      color: #f5b800;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 1.4px;
-      text-transform: uppercase;
-    }
-
-    .resource-card h3 {
-      margin: 10px 0 12px;
-      font-family: 'Lora', serif;
-      font-size: 25px;
-      line-height: 1.25;
-    }
-
-    .resource-card p {
-      color: rgba(245, 240, 225, 0.75);
-      font-size: 15px;
-    }
-
-    .resource-card .read-link {
-      display: inline-block;
-      margin-top: 18px;
-      color: #f5b800;
-      font-weight: 600;
-    }
-
-    .archive-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
-      gap: 24px;
-    }
-
-    .archive-card {
-      background: rgba(245, 240, 225, 0.04);
-      border: 1px solid rgba(245, 240, 225, 0.1);
-      border-radius: 12px;
-      padding: 36px;
-      transition: all 0.2s;
-      display: block;
-    }
-
-    .archive-card:hover {
-      background: rgba(245, 240, 225, 0.06);
-      border-color: rgba(245, 184, 0, 0.4);
-      transform: translateY(-2px);
-    }
-
-    .archive-card .issue-number {
-      font-family: 'Lora', serif;
-      font-style: italic;
-      color: rgba(245, 184, 0, 0.8);
-      font-size: 14px;
-      margin-bottom: 10px;
-    }
-
-    .archive-card h4 {
-      font-family: 'Lora', serif;
-      font-size: 26px;
-      font-weight: 600;
-      line-height: 1.2;
-      margin-bottom: 14px;
-    }
-
-    .archive-card .summary {
-      font-size: 15px;
-      color: rgba(245, 240, 225, 0.75);
-      margin-bottom: 18px;
-      line-height: 1.55;
-    }
-
-    .archive-card .read-link {
-      color: #f5b800;
-      font-weight: 600;
-      font-size: 14px;
-    }
-
-    footer {
-      padding: 48px;
-      text-align: center;
-      border-top: 1px solid rgba(245, 240, 225, 0.1);
-      color: rgba(245, 240, 225, 0.5);
-      font-size: 14px;
-    }
-
-    @media (max-width: 1300px) {
-      nav {
-        align-items: flex-start;
-        flex-direction: column;
-        gap: 18px;
-      }
-
-      nav ul {
-        width: 100%;
-        justify-content: flex-start;
-      }
-    }
-
-    @media (max-width: 768px) {
-      nav {
-        padding: 20px 24px;
-        gap: 16px;
-      }
-
-      nav ul {
-        flex-wrap: wrap;
-        justify-content: center;
-      }
-
-      .header-banner {
-        margin-top: 24px;
-        padding: 0 16px;
-      }
-
-      .intro {
-        padding: 0 24px;
-        margin: 32px auto 48px;
-      }
-
-      .intro p {
-        font-size: 18px;
-      }
-
-      .featured,
-      .archive,
-      .resources {
-        padding: 0 24px;
-      }
-
-      .featured-card {
-        padding: 36px 24px;
-      }
-
-      .featured-card h2 {
-        font-size: 32px;
-      }
-
-      .featured-card .summary {
-        font-size: 17px;
-      }
-
-      .archive-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .resource-grid {
-        grid-template-columns: 1fr;
-      }
+    .archive a:hover h3 { color: var(--signal); }
+    .archive time { color: var(--signal); font-size: 14px; font-weight: 700; }
+    .archive h3 { font-size: 28px; }
+    .archive p { color: var(--muted); }
+    @media (max-width: 720px) {
+      .archive a { grid-template-columns: 1fr; gap: 6px; }
     }
   </style>
 </head>
 <body>
-<h1 style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0">School's Out Field Notes</h1>
-  <nav>
-    <a href="/" class="brand">
-      School's Out Saturdays
-      <small>Preparing students for their future, not our past.</small>
-    </a>
-    <ul>
-      <li><a href="/#listen">Listen</a></li>
-      <li><a href="/field-notes" class="active">Field Notes</a></li>
-      <li><a href="/episodes/">Episodes</a></li>
-      <li><a href="/newsletter/">No-Code CAIO</a></li>
-      <li><a href="/events">Events</a></li>
-      <li><a href="/resources/">Resources</a></li>
-      <li><a href="/network">Network</a></li>
-      <li><a href="https://share-na2.hsforms.com/172rws_4LT7CcG4mtdk137w41aedp">Get in Touch</a></li>
-    </ul>
-  </nav>
-
-  <section class="header-banner">
-    <img src="/field-notes-header.webp" alt="School's Out Field Notes: Graphic reportage for educators. AI, school, work, and what students need next." width="2508" height="627" decoding="async" loading="lazy">
-  </section>
-
-  <section class="intro">
-    <p>A weekly companion to School's Out Saturdays. Practical signals, questions, and opportunities from the edge of school and work.</p>
-    <a class="subscribe-link" href="/#subscribe">Subscribe to Field Notes</a>
-  </section>
-
-  <section class="featured"><div class="section-label">Latest Field Note</div><a href="/field-notes/keep-the-hint-in-the-record/" class="featured-card"><span class="latest-tag">New · Field Note</span><div class="issue-number">December 4, 2026</div><h2>Keep the hint in the record</h2><p class="summary">A three-adult café rehearsal and a short observation sheet for keeping the help beside the finished response.</p><span class="read-more">Read the field note →</span></a></section>
-
-  <section class="archive">
-    <div class="section-label">The Archive</div>
-    <div class="archive-grid"><a href="/field-notes/try-it-again-with-one-thing-changed/" class="archive-card"><div class="issue-number">November 27, 2026</div><h4>Try it again with one thing changed</h4><p class="summary">Keep the skill steady, change one condition, and inspect the second attempt.</p><span class="read-link">Read the field note →</span></a><a href="/field-notes/make-room-for-the-unanswered-question/" class="archive-card"><div class="issue-number">November 20, 2026</div><h4>Make room for the unanswered question</h4><p class="summary">An educator-team rehearsal about missing evidence and useful clarification.</p><span class="read-link">Read the field note →</span></a><a href="/field-notes/before-the-next-ai-training-day/" class="archive-card"><div class="issue-number">November 1, 2026</div><h4>Before the next AI training day.</h4><p class="summary">Training day is the easy part. The real test is a Tuesday three weeks later. One practical signal, one thing to think about and one reply question.</p><span class="read-link">Read the field note →</span></a>
-<a class="archive-card" href="/field-notes/two-questions-one-document-set/"><small>November 13, 2026</small><h3>Two questions, one document set</h3><p>A fictional club notice exercise about current instructions, useful history, and missing evidence.</p><span>Read the edition →</span></a>
-<a href="/field-notes/what-would-count-as-progress/" class="archive-card"><div class="issue-number">October 16, 2026</div><h4>What would count as progress?</h4><p class="summary">An OKR planning conversation about objectives, evidence and the work we choose to carry out. Keep the ambition. Make progress checkable.</p><span class="read-link">Read the explainer board →</span></a>
-<a href="/field-notes/when-the-analogy-becomes-the-answer/" class="archive-card"><div class="issue-number">October 30, 2026</div><h4>When the analogy becomes the answer</h4><p class="summary">A small exercise in checking the boundary between a comparison and evidence.</p><span class="read-link">Read the edition →</span></a>
-<a href="/field-notes/keep-the-original-question/" class="archive-card"><div class="issue-number">October 23, 2026</div><h4>Keep the original question on the page.</h4><p class="summary">A small pilot-review practice: retain the starting question, inspect the evidence and make the next decision explicit.</p><span class="read-link">Read the board →</span></a>
-    <a href="/field-notes-issue-9" class="archive-card">
-
-      <div class="issue-number">Issue 9 · September 13, 2026</div>
-      <h4>Education 2040</h4>
-      <p class="summary">What should students still be able to do when the tool changes? Explore four classroom decision labs, then build a lesson experiment to take back to school.</p>
-      <span class="read-link">Explore the classroom labs →</span>
-    </a>
-      <a href="/field-notes-issue-8" class="archive-card">
-        <div class="issue-number">Issue 8 · September 2, 2026</div>
-        <h4>When Tier 2 Is Full, Look Upstream</h4>
-        <p class="summary">Notes from Batesville about instructional coherence, better evidence, and giving educators a usable way forward.</p>
-        <span class="read-link">Read →</span>
-      </a>
-      <a href="/field-notes-issue-7" class="archive-card">
-        <div class="issue-number">Issue 7 · July 30, 2026</div>
-        <h4>The Age of Intelligence</h4>
-        <p class="summary">Two years of AI implementation conversations in education keep sorting into four buckets. The curriculum is missing from all four.</p>
-        <span class="read-link">Read →</span>
-      </a>
-      <a href="/field-notes-issue-6" class="archive-card">
-        <div class="issue-number">Issue 6 · July 13, 2026</div>
-        <h4>The Staff-Room AI Test</h4>
-        <p class="summary">Give AI one job, one boundary, and one receipt. Then compare notes with another teacher.</p>
-        <span class="read-link">Read →</span>
-      </a>
-      <a href="/field-notes-issue-5" class="archive-card">
-        <div class="issue-number">Issue 5 · June 24, 2026</div>
-        <h4>The Ants Are Tired</h4>
-        <p class="summary">A Bug's Life is accidentally a pretty good AI implementation movie. Teachers are living inside the pressure system.</p>
-        <span class="read-link">Read →</span>
-      </a>
-      <a href="/field-notes-issue-4" class="archive-card">
-        <div class="issue-number">Issue 4 · June 14, 2026</div>
-        <h4>The Receipt Is the Learning</h4>
-        <p class="summary">AI can help students finish the work. That does not mean it helped them learn the thing. A field guide to Agentivism and the AI receipt.</p>
-        <span class="read-link">Read →</span>
-      </a>
-      <a href="/field-notes-issue-3" class="archive-card">
-        <div class="issue-number">Issue 3 · June 7, 2026</div>
-        <h4>The Greyed-Out Button</h4>
-        <p class="summary">Six hundred educators spent the day learning AI tools most of their students are not allowed to touch.</p>
-        <span class="read-link">Read →</span>
-      </a>
-      <a href="/field-notes-issue-2" class="archive-card">
-        <div class="issue-number">Issue 2 · May 13, 2026</div>
-        <h4>Shared language isn't enough.</h4>
-        <p class="summary">Schools need shared definitions. A field guide for spotting critical thinking, communication, adaptability, and preparedness in actual student work, not just in mission statements.</p>
-        <span class="read-link">Read →</span>
-      </a>
-      <a href="/field-notes-issue-1" class="archive-card">
-        <div class="issue-number">Issue 1 · May 7, 2026</div>
-        <h4>The Bridge Is the Assignment</h4>
-        <p class="summary">Access to AI is spreading fast. Readiness is something else. Students do not become ready because they can open a chatbot.</p>
-        <span class="read-link">Read →</span>
-      </a>
+  <a class="gear-bar" href="https://vibecodergear.com">Vibe Coder Gear is open. <strong>Shop the tees.</strong></a>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="/">AGI <span>Podcast</span></a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="/#listen">Listen</a>
+        <a href="/episodes/">Episodes</a>
+        <a href="/field-notes" aria-current="page">Field Notes</a>
+        <a href="/newsletter/">No-Code CAIO</a>
+        <a href="/events">Events</a>
+        <a href="/resources/">Resources</a>
+        <a href="/network">Network</a>
+        <a class="nav-gear" href="https://vibecodergear.com">Gear</a>
+        <a href="https://share-na2.hsforms.com/172rws_4LT7CcG4mtdk137w41aedp">Get in Touch</a>
+      </nav>
     </div>
-  </section>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Field Notes</p>
+        <h1>The weekly companion.</h1>
+        <p class="lede">Practical signals, questions, and opportunities from the edge of school and work.</p>
+        <div class="actions">
+          <a class="button button-signal" href="/#subscribe">Subscribe to Field Notes</a>
+        </div>
+      </div>
+    </section>
 
-  <section class="resources" aria-labelledby="indiana-ai-resources">
-    <div class="section-label" id="indiana-ai-resources">Indiana AI Implementation Resources</div>
-    <p class="resources-intro">Two practical Indiana Learning Lab resources shared through the Indiana Department of Education for educators exploring district AI implementation.</p>
-    <div class="resource-grid">
-      <a class="resource-card" href="https://inlearninglab.com/collections/artificial-intelligence-ai-district-implementation-spotlight-series">
-        <span class="resource-type">Resource collection</span>
-        <h3>AI District Implementation Spotlight Series</h3>
-        <p>Examples and implementation lessons from Indiana school districts putting AI policy and practice into motion.</p>
-        <span class="read-link">Explore the series →</span>
-      </a>
-      <a class="resource-card" href="https://inlearninglab.com/resources/artificial-intelligence-ai-spotlight-richmond-community-schools?collection=artificial-intelligence-ai-district-implementation-spotlight-series">
-        <span class="resource-type">Learning Lab resource</span>
-        <h3>Indiana Learning Lab AI Resource</h3>
-        <p>A Learning Lab resource for Indiana educators exploring AI implementation, planning, and educator support. Login may be required.</p>
-        <span class="read-link">Open in Learning Lab →</span>
-      </a>
+    <section>
+      <div class="wrap">
+        <p class="eyebrow">Latest</p>
+        <a class="card" href="/field-notes/keep-the-hint-in-the-record/">
+          <small>December 4, 2026</small>
+          <h2 class="section-title">Keep the hint in the record</h2>
+          <p>A three-adult café rehearsal and a short observation sheet for keeping the help beside the finished response.</p>
+          <span>Read the field note →</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="archive-title">
+      <div class="wrap">
+        <p class="eyebrow">Archive</p>
+        <h2 class="section-title" id="archive-title">Newest first.</h2>
+        <div class="archive">
+          <a href="/field-notes/try-it-again-with-one-thing-changed/"><time datetime="2026-11-27">November 27, 2026</time><div><h3>Try it again with one thing changed</h3><p>Keep the skill steady, change one condition, and inspect the second attempt.</p></div></a>
+          <a href="/field-notes/make-room-for-the-unanswered-question/"><time datetime="2026-11-20">November 20, 2026</time><div><h3>Make room for the unanswered question</h3><p>An educator-team rehearsal about missing evidence and useful clarification.</p></div></a>
+          <a href="/field-notes/two-questions-one-document-set/"><time datetime="2026-11-13">November 13, 2026</time><div><h3>Two questions, one document set</h3><p>A fictional club notice exercise about current instructions, useful history, and missing evidence.</p></div></a>
+          <a href="/field-notes/before-the-next-ai-training-day/"><time datetime="2026-11-01">November 1, 2026</time><div><h3>Before the next AI training day.</h3><p>Training day is the easy part. The real test is a Tuesday three weeks later. One practical signal, one thing to think about and one reply question.</p></div></a>
+          <a href="/field-notes/when-the-analogy-becomes-the-answer/"><time datetime="2026-10-30">October 30, 2026</time><div><h3>When the analogy becomes the answer</h3><p>A small exercise in checking the boundary between a comparison and evidence.</p></div></a>
+          <a href="/field-notes/keep-the-original-question/"><time datetime="2026-10-23">October 23, 2026</time><div><h3>Keep the original question on the page.</h3><p>A small pilot-review practice: retain the starting question, inspect the evidence and make the next decision explicit.</p></div></a>
+          <a href="/field-notes/what-would-count-as-progress/"><time datetime="2026-10-16">October 16, 2026</time><div><h3>What would count as progress?</h3><p>An OKR planning conversation about objectives, evidence and the work we choose to carry out. Keep the ambition. Make progress checkable.</p></div></a>
+          <a href="/field-notes-issue-9"><time datetime="2026-09-13">Issue 9 · September 13, 2026</time><div><h3>Education 2040</h3><p>What should students still be able to do when the tool changes? Explore four classroom decision labs, then build a lesson experiment to take back to school.</p></div></a>
+          <a href="/field-notes-issue-8"><time datetime="2026-09-02">Issue 8 · September 2, 2026</time><div><h3>When Tier 2 Is Full, Look Upstream</h3><p>Notes from Batesville about instructional coherence, better evidence, and giving educators a usable way forward.</p></div></a>
+          <a href="/field-notes-issue-7"><time datetime="2026-07-30">Issue 7 · July 30, 2026</time><div><h3>The Age of Intelligence</h3><p>Two years of AI implementation conversations in education keep sorting into four buckets. The curriculum is missing from all four.</p></div></a>
+          <a href="/field-notes-issue-6"><time datetime="2026-07-13">Issue 6 · July 13, 2026</time><div><h3>The Staff-Room AI Test</h3><p>Give AI one job, one boundary, and one receipt. Then compare notes with another teacher.</p></div></a>
+          <a href="/field-notes-issue-5"><time datetime="2026-06-24">Issue 5 · June 24, 2026</time><div><h3>The Ants Are Tired</h3><p>A Bug's Life is accidentally a pretty good AI implementation movie. Teachers are living inside the pressure system.</p></div></a>
+          <a href="/field-notes-issue-4"><time datetime="2026-06-14">Issue 4 · June 14, 2026</time><div><h3>The Receipt Is the Learning</h3><p>AI can help students finish the work. That does not mean it helped them learn the thing. A field guide to Agentivism and the AI receipt.</p></div></a>
+          <a href="/field-notes-issue-3"><time datetime="2026-06-07">Issue 3 · June 7, 2026</time><div><h3>The Greyed-Out Button</h3><p>Six hundred educators spent the day learning AI tools most of their students are not allowed to touch.</p></div></a>
+          <a href="/field-notes-issue-2"><time datetime="2026-05-13">Issue 2 · May 13, 2026</time><div><h3>Shared language isn't enough.</h3><p>Schools need shared definitions. A field guide for spotting critical thinking, communication, adaptability, and preparedness in actual student work, not just in mission statements.</p></div></a>
+          <a href="/field-notes-issue-1"><time datetime="2026-05-07">Issue 1 · May 7, 2026</time><div><h3>The Bridge Is the Assignment</h3><p>Access to AI is spreading fast. Readiness is something else. Students do not become ready because they can open a chatbot.</p></div></a>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="indiana-ai-resources">
+      <div class="wrap">
+        <p class="eyebrow" id="indiana-ai-resources">Indiana AI implementation resources</p>
+        <h2 class="section-title">From the Indiana Learning Lab.</h2>
+        <p class="lede">Two practical Indiana Learning Lab resources shared through the Indiana Department of Education for educators exploring district AI implementation.</p>
+        <div class="cards" style="margin-top: 22px;">
+          <a class="card" href="https://inlearninglab.com/collections/artificial-intelligence-ai-district-implementation-spotlight-series">
+            <small>Resource collection</small>
+            <h3>AI District Implementation Spotlight Series</h3>
+            <p>Examples and implementation lessons from Indiana school districts putting AI policy and practice into motion.</p>
+            <span>Explore the series →</span>
+          </a>
+          <a class="card" href="https://inlearninglab.com/resources/artificial-intelligence-ai-spotlight-richmond-community-schools?collection=artificial-intelligence-ai-district-implementation-spotlight-series">
+            <small>Learning Lab resource</small>
+            <h3>Indiana Learning Lab AI Resource</h3>
+            <p>A Learning Lab resource for Indiana educators exploring AI implementation, planning, and educator support. Login may be required.</p>
+            <span>Open in Learning Lab →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <div><strong>AGI Podcast</strong> · Field Notes · © 2027</div>
+      <a href="/#subscribe">Subscribe</a>
     </div>
-  </section>
-
-  <footer>
-    <p>School's Out Saturdays · Part of the AGI Podcast network</p>
   </footer>
 </body>
 </html>
