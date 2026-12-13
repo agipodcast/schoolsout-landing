@@ -4,6 +4,9 @@
 # live in functions/_middleware.js. See REDIRECTS.md and LAUNCH.md.
 
 /networkTOOLS /network 301
+# Temporary listening aliases from main. Both slash forms land on the homepage listen section.
+/listen /#listen 302
+/listen/ /#listen 302
 
 # Flat pages: no .html, no trailing slash
 /field-notes.html /field-notes 301
