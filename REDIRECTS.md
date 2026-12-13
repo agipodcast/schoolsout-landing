@@ -85,6 +85,13 @@ Two pages exist in the repo and were not in that list of 55. They still 301 with
 
 They are not linked from the public indexes and they are not in the sitemap.
 
+## Listening aliases
+
+From `main`, both of these are temporary 302s to the homepage listen section:
+
+- `/listen` → `/#listen`
+- `/listen/` → `/#listen`
+
 ## One URL style
 
 Canonical form:

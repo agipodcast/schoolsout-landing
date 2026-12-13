@@ -261,8 +261,59 @@ html:not([data-heartland="on"]) #heartland { display: none; }
 
 .empty-card { min-height: 0; }
 
+/* Two public profile cards. The grid is three columns once a third card is added. */
+.profiles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.profiles:has(> :nth-child(3)) {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.profile {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 24px;
+  border-radius: 24px;
+  border: 1px solid var(--line);
+  background: rgba(246, 243, 234, 0.03);
+}
+.profile-mark {
+  width: 72px;
+  height: 72px;
+  border-radius: 20px;
+  display: grid;
+  place-items: center;
+  background: var(--signal);
+  color: var(--signal-ink);
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 26px;
+  letter-spacing: -0.04em;
+}
+.profile h3 { font-size: 32px; }
+.profile .role { color: var(--signal); font-weight: 750; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; }
+.profile p { color: var(--muted); }
+.profile .button { align-self: flex-start; width: auto; }
+.offers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.offer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 22px;
+  border-radius: 22px;
+  border: 1px solid var(--line);
+  background: rgba(246, 243, 234, 0.03);
+}
+.offer h3 { font-size: 28px; }
+.offer p { color: var(--muted); }
+.offer .button { align-self: flex-start; margin-top: auto; }
+.offer-school { border-color: rgba(226, 255, 77, 0.4); }
+
 @media (max-width: 860px) {
-  .hero-grid, .cards, .listen-row, .split, .gear-layout { grid-template-columns: 1fr; }
+  .hero-grid, .cards, .listen-row, .split, .gear-layout, .profiles, .profiles:has(> :nth-child(3)), .offers { grid-template-columns: 1fr; }
+  .offer .button { width: auto; }
   .gear-word { text-align: left; }
   .hero { padding-top: 42px; }
   h1 { font-size: clamp(44px, 12vw, 68px); }
