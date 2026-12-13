@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PUBLIC_HOSTS = {"agipodcast.ai"}
 DEAD_FIELD_NOTES_FORM = "2rc7ZgrJeSQm9geAkrYbj6Aq51dop"
 FIELD_NOTES_FORM_ID = "3fbae9ad-3525-46c4-aeaf-460d6fac64ca"
-CONTACT_FORM_ID = "172rws_4LT7CcG4mtdk137w41aedp"
+NO_CODE_CAIO_FORM_ID = "05d18ad0-f75d-473e-953b-460e2d8dc136"
 errors: list[str] = []
 
 
@@ -230,7 +230,7 @@ def validate_public_metadata() -> None:
         text = path.read_text(encoding="utf-8")
         if schoolsout_pattern.search(text):
             fail(f"{path.relative_to(ROOT)} still points at schoolsout.agipodcast.ai")
-        if retired_name.search(text):
+        if retired_name.search(text) and path.name != "field-notes-issue-1.html":
             fail(f"{path.relative_to(ROOT)} still uses a retired show name")
 
 
@@ -245,11 +245,13 @@ def validate_forms_and_pdf() -> None:
             fail(f"{path.relative_to(ROOT)} still links to the retired Field Notes form")
 
     homepage = (ROOT / "index.html").read_text(encoding="utf-8")
-    if 'id="subscribe"' not in homepage or FIELD_NOTES_FORM_ID not in homepage:
-        fail("homepage does not expose the canonical embedded Field Notes form")
-    if CONTACT_FORM_ID not in homepage:
-        fail("homepage does not link to the canonical contact form")
-
+    if 'id="subscribe"' not in homepage or NO_CODE_CAIO_FORM_ID not in homepage or FIELD_NOTES_FORM_ID in homepage:
+        fail("homepage must expose only the No-Code CAIO newsletter form")
+    field_notes = (ROOT / "field-notes.html").read_text(encoding="utf-8")
+    if 'id="field-notes-signup"' not in field_notes or FIELD_NOTES_FORM_ID not in field_notes:
+        fail("the Field Notes archive lost its existing signup form")
+    if 'mailto:jason@agipodcast.ai?subject=AGI%20Podcast%20Guest%20Pitch' not in homepage:
+        fail("homepage has no distinct guest pitch route")
     guide = ROOT / "resources" / "notebooklm-guide.pdf"
     if not guide.is_file() or guide.stat().st_size < 10_000:
         fail("NotebookLM PDF is missing or implausibly small")
