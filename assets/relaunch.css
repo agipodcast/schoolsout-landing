@@ -1,0 +1,60 @@
+/* Radio journal: a midnight canvas, gold only for action, no gradient. */
+.relaunch{--night:#101933;--accent:#f5b819;--fg:#f8f5ef;--quiet:#c4cee0;--rule:#44516c;background:var(--night);color:var(--fg);font-family:"Public Sans",system-ui,sans-serif;line-height:1.55;margin:0}
+.relaunch h1,.relaunch h2,.relaunch h3,.wordmark{font-family:Archivo,system-ui,sans-serif;color:var(--fg);letter-spacing:-.035em}
+.relaunch a{color:inherit;text-underline-offset:.24em}.relaunch a:hover{color:var(--accent)}
+.relaunch :focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.broadcast,.broadcast-footer{border-bottom:1px solid var(--rule);padding-inline:clamp(18px,5vw,76px)}
+.broadcast-bar,.broadcast-footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.broadcast-bar{max-width:1420px;margin:auto}.wordmark{font-weight:900;font-size:1.7rem;white-space:nowrap;text-decoration:none}.wordmark span{font-weight:500}
+.broadcast-wide,.broadcast-footer nav{display:flex;gap:1.4rem;flex-wrap:wrap}.broadcast-mobile{display:none}
+.relaunch .air{max-width:1510px;margin:auto;padding:0 clamp(18px,5vw,76px)}
+.relaunch .air section{padding:clamp(32px,6vw,84px) 0}
+.relaunch .lead-episode{display:grid;grid-template-columns:1.19fr 1fr;gap:clamp(20px,5vw,90px);align-items:center}
+.lead-copy h1{font-weight:900;font-size:clamp(2.45rem,5.5vw,6.1rem);line-height:.99;margin:.19em 0 .3em;text-wrap:balance}
+.air-date,.host-role{color:var(--quiet);font-size:.8rem;letter-spacing:.065em;font-weight:700}.air-date span{margin-inline:.55rem;color:var(--accent)}
+.lead-copy>p:not(.air-date){font-size:clamp(1.05rem,1.6vw,1.4rem);max-width:40ch;color:var(--quiet)}
+.episode-art{margin:0;max-width:640px;border-bottom:6px solid var(--accent)}.episode-art img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
+.air-actions{display:flex;align-items:center;gap:1.1rem;flex-wrap:wrap;margin-top:1.5rem}.play{background:var(--accent);color:var(--night);border:0;padding:.9rem 1.2rem;font:700 1rem "Public Sans",sans-serif;cursor:pointer}
+.lead-copy audio:not([hidden]){display:block;width:min(100%,32rem);margin-top:1.1rem}
+.air-section,.relaunch #listen{border-top:1px solid var(--rule)}
+.air-heading{display:flex;align-items:baseline;justify-content:space-between;gap:1.1rem;flex-wrap:wrap}
+.air h2,.live-archive h2{font-size:clamp(1.75rem,3.2vw,3.65rem);line-height:1.08;margin:0 0 .6em;font-weight:800}
+.ep-lines{list-style:none;padding:0;margin:0}.ep-lines li{border-top:1px solid var(--rule)}
+.ep-lines a{display:flex;align-items:center;gap:1rem;padding:.8rem 0;min-height:56px;text-decoration:none}
+.ep-lines strong{flex:1}.ep-lines time{color:var(--quiet);font-size:.83rem;white-space:nowrap}
+.ep-lines img{height:52px;width:52px;object-fit:cover}.radio-hosts,.signup-band{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1rem,4vw,3.5rem)}
+.radio-hosts article{border-top:1px solid var(--rule);padding-top:1rem}.radio-hosts h3{font-size:1.7rem;margin:0}.plain-links{display:flex;flex-wrap:wrap;gap:1.1rem 2rem;padding:0;list-style:none}
+.relaunch #listen .wrap{width:100%;max-width:none}.relaunch #listen{scroll-margin-top:20px}
+.relaunch #listen .button{background:none;border:1px solid var(--rule);color:var(--fg);border-radius:0}
+.relaunch #listen .eyebrow{color:var(--accent)}.relaunch .gear-line{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap}
+.broadcast-footer{border-top:1px solid var(--rule);border-bottom:0;min-height:84px}
+.episode-archive .site-header,.episode-archive .ep-card,.episode-archive .ep-card.featured{background:var(--night);border-radius:0;box-shadow:none}.episode-archive .ep-grid{grid-template-columns:1fr}
+.episode-archive .page-head{text-align:left;margin-left:0}.episode-archive .live-archive{padding:1em 0 2em}.episode-archive .ep-date,.episode-archive .section-label{color:var(--accent)}
+@media(max-width:740px){.broadcast-wide{display:none}.broadcast-mobile{display:block}.broadcast-mobile summary{cursor:pointer;padding:.65rem}.broadcast-mobile nav{position:absolute;right:18px;z-index:9;background:var(--night);border:1px solid var(--rule);padding:1rem;display:grid;gap:.8rem}.relaunch .lead-episode,.radio-hosts,.signup-band{grid-template-columns:1fr}.lead-copy h1{text-wrap:initial}.episode-art{max-width:100%}.broadcast-footer{align-items:flex-start;flex-direction:column;padding-block:1rem}.ep-lines a{gap:.55rem}.ep-lines img{width:40px;height:40px}.ep-lines time{font-size:.75rem}}
+.relaunch .skip:not(:focus){clip-path:inset(100%);top:0}
+.relaunch .skip:focus{background:var(--accent);color:var(--night)}
+
+/* One full-bleed episode poster, then a compact host credit strip. */
+.relaunch .lead-episode{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1fr);align-items:end;min-height:min(660px,75vh);margin:clamp(14px,3vw,40px) 0 0;padding:clamp(20px,4vw,64px);overflow:hidden;background:#080f24;border-bottom:1px solid var(--rule)}
+.poster-copy{z-index:1;max-width:min(70%,820px);align-self:end}
+.poster-masthead{color:var(--fg);font:800 clamp(.85rem,1.1vw,1.08rem)/1 Archivo,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;margin:0 0 1rem}
+.lead-copy h1{font-size:clamp(2.5rem,6.2vw,6.8rem);text-wrap:balance;margin:.16em 0 .27em}
+.lead-copy>p:not(.air-date){color:var(--fg);max-width:35ch}
+.relaunch .episode-art{z-index:-2;position:absolute;right:0;inset-block:0;width:63%;max-width:none;border:0}
+.relaunch .episode-art img{height:100%;aspect-ratio:auto;object-position:center 43%;object-fit:cover}
+.relaunch .lead-episode::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#080f24 0%,#080f24 29%,rgba(8,15,36,.86) 43%,rgba(8,15,36,.31) 71%,transparent 100%)}
+.relaunch .radio-hosts article{display:grid;grid-template-columns:clamp(85px,10vw,156px) 1fr;gap:clamp(.75rem,2.2vw,2rem);align-items:center;padding:.9rem 0 0}
+.radio-hosts img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.radio-hosts .host-role{margin:0 0 .3rem}.radio-hosts article p{max-width:38ch}
+.relaunch .air #hosts{padding-block:clamp(25px,4vw,54px)}
+@media(max-width:700px){
+ .relaunch .lead-episode{min-height:0;margin-inline:calc(-1 * clamp(18px,5vw,76px));padding:160px clamp(18px,5vw,76px) 26px}
+ .relaunch .episode-art{width:100%;height:330px;left:0;right:auto;bottom:auto}
+ .relaunch .episode-art img{object-position:63% 37%}
+ .relaunch .lead-episode::after{background:linear-gradient(180deg,rgba(8,15,36,.14) 0,rgba(8,15,36,.73) 170px,#080f24 325px)}
+ .poster-copy{max-width:100%;width:100%;align-self:end}
+ .lead-copy h1{font-size:clamp(2.25rem,9.8vw,4.3rem)}
+}
+.relaunch .air .lead-episode{padding:clamp(24px,4vw,60px)}
+@media(max-width:700px){.relaunch .air .lead-episode{padding:132px clamp(18px,5vw,76px) 27px}}
+.signup-paper{background:#faf9f4;color:#101933;padding:clamp(16px,2.5vw,32px);min-width:0}.signup-paper a{color:#254f87}.signup-paper iframe{max-width:100%}

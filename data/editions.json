@@ -1,15 +1,51 @@
 {
   "publication": "No-Code CAIO",
   "description": "The weekly pulse on real AI work for managers, small-business owners, and nonprofit leaders.",
-  "url": "https://schoolsout.agipodcast.ai/newsletter/",
+  "url": "https://agipodcast.ai/newsletter/",
   "author": "Jason Padgett",
-  "updated": "2026-09-11",
+  "updated": "2026-11-17",
   "editions": [
+    {
+      "title": "Give the agent a stopping point",
+      "url": "https://agipodcast.ai/newsletter/give-the-agent-a-stopping-point/",
+      "date": "2026-11-17",
+      "description": "A practical stopping agreement for delegated work: evidence, a human decision, and a limit on the next attempt."
+    },
+    {
+      "title": "Who keeps the answer current?",
+      "url": "https://agipodcast.ai/newsletter/who-keeps-the-answer-current/",
+      "date": "2026-11-10",
+      "description": "A source owner, two questions, and a practical check for answers that have gone stale."
+    },
+    {
+      "title": "Start where the work already lives",
+      "url": "https://agipodcast.ai/newsletter/start-where-the-work-already-lives/",
+      "date": "2026-11-01",
+      "description": "A shared AI assistant across Slack, Jira, HubSpot and internal docs, built with zero code. What the plumbing handles, what still needs a person, and a pilot you can start this week."
+    },
+    {
+      "title": "Surfing the Gap",
+      "url": "https://agipodcast.ai/newsletter/surfing-the-gap/",
+      "date": "2026-10-27",
+      "description": "A conversation by the fire, a nature-versus-nurture question, and a practical way to make your agent challenge your thinking."
+    },
+    {
+      "title": "Who accepts the work?",
+      "url": "https://agipodcast.ai/newsletter/who-accepts-the-work/",
+      "date": "2026-10-20",
+      "description": "Name the human reviewer, the evidence and the limits before work begins."
+    },
+    {
+      "title": "Agree on the outcome. Then delegate.",
+      "url": "https://agipodcast.ai/newsletter/agree-on-the-outcome-then-delegate/",
+      "date": "2026-10-13",
+      "description": "A practical leadership brief on agreeing outcomes, defining accountable delegation and reviewing measurable progress with an agent team."
+    },
     {
       "number": 10,
       "label": "Working artifact 001",
       "title": "Stop reading about AI. Make it do something.",
-      "url": "https://schoolsout.agipodcast.ai/newsletter/editions/working-artifact-001",
+      "url": "https://agipodcast.ai/newsletter/editions/working-artifact-001",
       "date": "2026-09-04",
       "description": "A working AI artifact you can click, question, save, share, and use to decide your next move.",
       "readTime": "Interactive"
@@ -18,7 +54,7 @@
       "number": 9,
       "label": "Session 003",
       "title": "Now Make It Useful",
-      "url": "https://schoolsout.agipodcast.ai/newsletter/editions/edition-009",
+      "url": "https://agipodcast.ai/newsletter/editions/edition-009",
       "date": "2026-08-16",
       "description": "AI can organize a messy workday into useful pages, smaller decisions, and clearer next steps. People still decide what is true, important, and safe.",
       "readTime": "6 min"
@@ -27,7 +63,7 @@
       "number": 8,
       "label": "Session 002",
       "title": "Turn Your Glasses Around",
-      "url": "https://schoolsout.agipodcast.ai/newsletter/editions/edition-008",
+      "url": "https://agipodcast.ai/newsletter/editions/edition-008",
       "date": "2026-08-09",
       "description": "A practical conversation about the AI-infused future, the questions worth asking, and the rooms where people can work through what comes next together.",
       "readTime": "5 min"
@@ -36,7 +72,7 @@
       "number": 7,
       "label": "Session 001",
       "title": "The Night We Gave AI Agents a Room",
-      "url": "https://schoolsout.agipodcast.ai/newsletter/editions/edition-007",
+      "url": "https://agipodcast.ai/newsletter/editions/edition-007",
       "date": "2026-08-03",
       "description": "Two AI agents finally shared a dependable room, survived a restart, challenged each other's work, and printed the failures beside the wins.",
       "readTime": "6 min"
@@ -45,7 +81,7 @@
       "number": 6,
       "label": "Countdown 6",
       "title": "Eighty Hours of Work. Ninety Minutes.",
-      "url": "https://schoolsout.agipodcast.ai/newsletter/editions/edition-006",
+      "url": "https://agipodcast.ai/newsletter/editions/edition-006",
       "date": "2026-07-14",
       "description": "Seven AI agents did what Jason figures was eighty to a hundred hours of work in ninety minutes, plus the setup that keeps a business running when the models change.",
       "readTime": "6 min"
@@ -54,7 +90,7 @@
       "number": 5,
       "label": "Episode 002",
       "title": "From Org Chart to Operating System",
-      "url": "https://schoolsout.agipodcast.ai/newsletter/editions/edition-005",
+      "url": "https://agipodcast.ai/newsletter/editions/edition-005",
       "date": "2026-07-07",
       "description": "Nine days ago I held a constitutional convention with my AI agents. This is what got built, what is honestly still a demo, and why the gates are the part worth copying.",
       "readTime": "4 min"
@@ -62,7 +98,7 @@
     {
       "number": 4,
       "title": "Your AI Agents Need an Org Chart",
-      "url": "https://schoolsout.agipodcast.ai/newsletter/editions/edition-004",
+      "url": "https://agipodcast.ai/newsletter/editions/edition-004",
       "date": "2026-06-29",
       "description": "One AI agent feels like magic. Three AI agents need management, governance, a shared record, and receipts.",
       "readTime": "7 min"
@@ -70,7 +106,7 @@
     {
       "number": 3,
       "title": "I Put Two AIs in a Slack Channel",
-      "url": "https://schoolsout.agipodcast.ai/newsletter/editions/edition-003",
+      "url": "https://agipodcast.ai/newsletter/editions/edition-003",
       "date": "2026-06-22",
       "description": "What it looks like when a non-coder runs an AI operating system, using one real Saturday of three-agent podcast production as the case.",
       "readTime": "8 min"
@@ -78,7 +114,7 @@
     {
       "number": 2,
       "title": "Don't Marry the Model",
-      "url": "https://schoolsout.agipodcast.ai/newsletter/editions/edition-002",
+      "url": "https://agipodcast.ai/newsletter/editions/edition-002",
       "date": "2026-06-15",
       "description": "What the overnight shutdown of Anthropic's Fable 5 and Mythos 5 teaches every business that quietly runs on a single AI model.",
       "readTime": "7 min"
@@ -86,7 +122,7 @@
     {
       "number": 1,
       "title": "Done Being Victor Frankenstein",
-      "url": "https://schoolsout.agipodcast.ai/newsletter/editions/edition-001",
+      "url": "https://agipodcast.ai/newsletter/editions/edition-001",
       "date": "2026-06-08",
       "description": "One real week of turning copy-paste chaos into agentic workflows, no code required.",
       "readTime": "7 min"
