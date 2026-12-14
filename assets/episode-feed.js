@@ -16,13 +16,15 @@
   const artHosts = ['d3t3ozftmdmh3i.cloudfront.net', 'i.scdn.co'];
   const text = (item, tag) => item.getElementsByTagName(tag)[0]?.textContent || '';
   const node = (tag, value) => { const n = document.createElement(tag); if (value) n.textContent = value; return n; };
+  const showArt = (item) => item.ownerDocument.querySelector('channel').getElementsByTagNameNS('http://www.itunes.com/dtds/podcast-1.0.dtd','image')[0]?.getAttribute('href');
   const pick = (item) => {
     const name = text(item,'title').trim();
+    const art = item.getElementsByTagNameNS('http://www.itunes.com/dtds/podcast-1.0.dtd','image')[0]?.getAttribute('href');
     const rex = name.includes('Rex Haragan') && name.includes('Chainsaw Chicken');
     return {name, date:new Date(text(item,'pubDate')), note:rex ? 'Rex Haragan is 72 and uses AI to make video satire. Meet the guy behind Chainsaw Chicken.' : (plain(text(item,'description')).match(/^(.{20,180}?[.!?])(?:\s|$)/)?.[1] || '').trim(),
       link:allowed(text(item,'link'), ['podcasters.spotify.com', 'creators.spotify.com', 'open.spotify.com', 'anchor.fm']),
       audio:allowed(item.querySelector('enclosure')?.getAttribute('url'), ['anchor.fm','d3ctxlq1ktw2nl.cloudfront.net']),
-      image:rex ? '/assets/rex-haragan-episode.jpg' : allowed(item.getElementsByTagNameNS('http://www.itunes.com/dtds/podcast-1.0.dtd','image')[0]?.getAttribute('href'), artHosts) };
+      image:rex ? '/assets/rex-haragan-episode.jpg' : art === showArt(item) ? '/assets/jason-padgett-portrait.jpg' : allowed(art, artHosts), rex, channelArt:art === showArt(item) };
   };
   fetch(feed,{credentials:'omit',signal:AbortSignal.timeout(7000)})
     .then(res => { if (!res.ok) throw Error('Feed unavailable'); return res.text(); })
@@ -36,11 +38,13 @@
         const title = featured.querySelector('[data-title]');
         const note = featured.querySelector('[data-note]');
         const art = featured.querySelector('[data-art]');
-        title.textContent = ep.name;
+        const isDuoEpisode = ep.name === 'AI Moves Fast. What Matters Now? with Julie & Jason';
+        title.textContent = isDuoEpisode ? 'AI Moves Fast. What Matters Now?' : ep.name;
         const d = featured.querySelector('[data-date]'); d.textContent = fmt.format(ep.date); d.dateTime = ep.date.toISOString().slice(0,10);
         note.textContent = ep.note || 'A conversation from the AGI Podcast.';
-        art.src = ep.image || '/assets/og.png'; art.alt = ep.image ? ep.name + ' episode artwork' : 'AGI Podcast artwork';
-        featured.querySelector('[data-episode-link]').href = ep.link;
+        art.src = ep.image || '/assets/og.png'; art.alt = ep.rex ? 'Chainsaw Chicken episode artwork' : ep.channelArt ? 'Jason Padgett' : 'Episode artwork';
+        if (isDuoEpisode) note.textContent = 'Julie Koehrer and Jason Padgett on what deserves your attention when AI keeps speeding up.';
+        const detail = featured.querySelector('[data-episode-link]'); detail.href = ep.link; detail.setAttribute('aria-label', 'Episode details: ' + ep.name);
         const play = featured.querySelector('[data-play]'); play.dataset.src = ep.audio;
       }
       if (list) {
