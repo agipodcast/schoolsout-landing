@@ -57,3 +57,4 @@
 }
 .relaunch .air .lead-episode{padding:clamp(24px,4vw,60px)}
 @media(max-width:700px){.relaunch .air .lead-episode{padding:132px clamp(18px,5vw,76px) 27px}}
+.signup-paper{background:#faf9f4;color:#101933;padding:clamp(16px,2.5vw,32px);min-width:0}.signup-paper a{color:#254f87}.signup-paper iframe{max-width:100%}
