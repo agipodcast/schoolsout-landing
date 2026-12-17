@@ -8,7 +8,7 @@ AGI Podcast is one show, hosted by Jason Padgett. Advance, grow, and innovate wi
 
 ## Cast
 
-- [Cast of Characters](https://agipodcast.ai/cast/): Hosts Jason Padgett, Julie Koehrer, and Hudson Conkling, and Muse, the Chief Marketing Agent for AGI Podcast and Wooden Boy Industries.
+- [Cast of Characters](https://agipodcast.ai/cast/): Meet Jason Padgett, Julie Koehrer, and Hudson Conkling, plus the four AI agents: Chat, Duet, GrokBot, and Muse.
 
 Canonical site: https://agipodcast.ai/
 
