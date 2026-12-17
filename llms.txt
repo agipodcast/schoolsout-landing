@@ -6,6 +6,10 @@
 
 AGI Podcast is one show, hosted by Jason Padgett. Advance, grow, and innovate with AI. The tagline is "preparing students for their future, not our past." Two written publications sit beside the show: the No-Code CAIO newsletter for non-technical leaders, and Field Notes for educators.
 
+## Cast
+
+- [Cast of Characters](https://agipodcast.ai/cast/): Meet Jason Padgett, Julie Koehrer, and Hudson Conkling, plus the four AI agents: Chat, Duet, GrokBot, and Muse.
+
 Canonical site: https://agipodcast.ai/
 
 ## Publications

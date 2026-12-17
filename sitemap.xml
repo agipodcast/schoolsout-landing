@@ -192,4 +192,10 @@
 <url><loc>https://agipodcast.ai/field-notes/make-room-for-the-unanswered-question/</loc><lastmod>2026-11-16</lastmod></url>
 <url><loc>https://agipodcast.ai/field-notes/try-it-again-with-one-thing-changed/</loc><lastmod>2026-11-26</lastmod></url>
 <url><loc>https://agipodcast.ai/field-notes/keep-the-hint-in-the-record/</loc><lastmod>2026-12-01</lastmod></url>
+  <url>
+    <loc>https://agipodcast.ai/cast/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
