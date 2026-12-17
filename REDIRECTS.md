@@ -96,7 +96,7 @@ From `main`, both of these are temporary 302s to the homepage listen section:
 
 Canonical form:
 
-- A directory ends with a slash: `/episodes/`, `/newsletter/`, `/resources/`, `/work-samples/`, `/events/behind-the-cape/`, `/field-notes/<slug>/`, `/newsletter/<slug>/`.
+- A directory ends with a slash: `/episodes/`, `/newsletter/`, `/resources/`, `/work-samples/`, `/cast/`, `/events/behind-the-cape/`, `/field-notes/<slug>/`, `/newsletter/<slug>/`. `/cast-of-characters` and `/cast-of-characters/` 301 to `/cast/`.
 - A single document has no slash and no `.html`: `/field-notes`, `/events`, `/network`, `/field-notes-issue-1`, `/resources/notebooklm-guide`, `/newsletter/editions/edition-001`.
 
 `_redirects` 301s the other form (`.html`, `index.html`, or the opposite slash) to that canonical path. The old numbered Field Notes and the old `/newsletter/editions/edition-NNN` pages are different articles from the newer slug essays. They are not two addresses for one piece, so both stay. New notes and editions use the slug directory. The numbered URLs stay canonical for the pieces that were published there.
