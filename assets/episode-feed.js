@@ -48,7 +48,8 @@
         const play = featured.querySelector('[data-play]'); play.dataset.src = ep.audio;
       }
       if (list) {
-        const items = episodes.slice(featured ? 1 : 0, featured ? 5 : 18).map(e => {
+        const featuredLink = featured?.querySelector('[data-episode-link]')?.href;
+        const items = episodes.filter(e => e.link !== featuredLink).slice(0, featured ? 4 : 18).map(e => {
           const li = node('li'), link = node('a'), title = node('strong',e.name), d = node('time',fmt.format(e.date));
           d.dateTime = e.date.toISOString().slice(0,10); link.href = e.link;
           if (e.image) { const im = node('img'); im.src=e.image; im.alt=''; im.loading='lazy'; im.width=70; im.height=70; link.append(im); }
