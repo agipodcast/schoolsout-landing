@@ -3,8 +3,14 @@
   "description": "The weekly pulse on real AI work for managers, small-business owners, and nonprofit leaders.",
   "url": "https://agipodcast.ai/newsletter/",
   "author": "Jason Padgett",
-  "updated": "2026-11-17",
+  "updated": "2026-12-29",
   "editions": [
+    {
+      "title": "Are you down with MCP?",
+      "url": "https://agipodcast.ai/newsletter/are-you-down-with-mcp/",
+      "date": "2026-12-29",
+      "description": "A clear instruction names the problem, the outcome, what done looks like, what good enough looks like, how much freedom the other side has, and what must not happen."
+    },
     {
       "title": "Give the agent a stopping point",
       "url": "https://agipodcast.ai/newsletter/give-the-agent-a-stopping-point/",
