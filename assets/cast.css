@@ -1,5 +1,5 @@
 /* AGI Cast of Characters */
-.cast{--cast-gold:#f5b819;--cast-ink:#101933;--cast-rule:#44516c;--cast-muted:#c4cee0}
+.cast{--cast-gold:#f5b819;--cast-ink:#000000;--cast-rule:#444444;--cast-muted:#c4cee0}
 .cast *{box-sizing:border-box}
 .cast .cast-wrap{width:min(1200px,100% - clamp(36px,9vw,144px));margin:auto}
 .cast .cast-hero{padding-block:clamp(28px,5vw,60px);border-bottom:1px solid var(--cast-rule)}
@@ -11,7 +11,7 @@
 .cast .roster h2{font-size:clamp(2rem,5vw,4.1rem);line-height:1;margin:0 0 1.3rem}
 .cast .host-profile,.cast .agent-profile{display:grid;align-items:start;border-top:1px solid var(--cast-rule);gap:clamp(18px,3vw,42px);padding-block:clamp(22px,4vw,46px)}
 .cast .host-profile{grid-template-columns:minmax(0,270px) minmax(0,1fr)}
-.cast .host-profile img{width:100%;aspect-ratio:1;object-fit:contain;display:block;background:#0a1123}
+.cast .host-profile img{width:100%;aspect-ratio:1;object-fit:contain;display:block;background:#000000}
 .cast .bio{max-width:69ch}
 .cast h3{font-size:clamp(1.65rem,3vw,2.9rem);margin:0 0 .5em;line-height:1}
 .cast .bio p:not(.role){font-size:1.04rem;margin:.7em 0;color:#ecedf3}
@@ -23,3 +23,5 @@
 .cast .broadcast-footer{padding-block:1rem}
 @media(max-width:770px){.cast .agent-grid{grid-template-columns:1fr}}
 @media(max-width:620px){.cast .host-profile{grid-template-columns:1fr}.cast .host-profile .portrait{width:min(100%,330px)}}
+
+.cast .astra-mark{aspect-ratio:1;border-radius:50%;border:1px solid var(--cast-gold);display:grid;place-items:center;background:#111;color:var(--cast-gold);font:900 clamp(2rem,5vw,3.6rem)/1 Archivo,system-ui,sans-serif}

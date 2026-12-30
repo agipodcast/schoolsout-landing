@@ -1,7 +1,7 @@
 /* AGI Podcast relaunch. One stylesheet for the public shell. */
 :root {
-  --bg: #090b10;
-  --bg-2: #12151c;
+  --bg: #000000;
+  --bg-2: #151515;
   --ink: #f6f3ea;
   --muted: #b7b1a6;
   --line: rgba(246, 243, 234, 0.14);
@@ -19,10 +19,7 @@
 html { scroll-behavior: smooth; }
 body {
   margin: 0;
-  background:
-    radial-gradient(900px 480px at 100% -10%, rgba(226, 255, 77, 0.14), transparent 60%),
-    radial-gradient(700px 420px at -10% 20%, rgba(255, 77, 46, 0.12), transparent 55%),
-    var(--bg);
+  background: var(--bg);
   color: var(--ink);
   font-family: var(--font);
   font-size: 18px;
@@ -67,7 +64,7 @@ h1, h2, h3, h4 {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: rgba(9, 11, 16, 0.88);
+  background: rgba(0, 0, 0, 0.88);
   backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--line);
 }
@@ -183,7 +180,7 @@ section { padding: 64px 0; }
 .band {
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
-  background: rgba(18, 21, 28, 0.72);
+  background: rgba(21, 21, 21, 0.72);
 }
 .gear-band {
   background:

@@ -8,7 +8,7 @@ AGI Podcast is one show, hosted by Jason Padgett. Advance, grow, and innovate wi
 
 ## Cast
 
-- [Cast of Characters](https://agipodcast.ai/cast/): Meet Jason Padgett, Julie Koehrer, and Hudson Conkling, plus the four AI agents: Chat, Duet, GrokBot, and Muse.
+- [Cast of Characters](https://agipodcast.ai/cast/): Meet Jason Padgett, Julie Koehrer, and Hudson Conkling, plus the AI agents: Chat, Duet, GrokBot, Muse, and Astra.
 
 Canonical site: https://agipodcast.ai/
 
@@ -28,6 +28,7 @@ Canonical site: https://agipodcast.ai/
 
 Per-episode pages with a player, summary, and guest. More are being added. The full catalog is in the episodes JSON below.
 
+- [AI Education Podcasts](https://agipodcast.ai/ai-education-podcasts/): Four conversations for teachers, school leaders, and curious parents.
 - [Episodes index](https://agipodcast.ai/episodes/): Browsable list of every AGI Podcast episode.
 - [You Can't Shape What You Won't Use: Anne Leftwich on AI at Indiana University](https://agipodcast.ai/episodes/you-cant-shape-what-you-wont-use): Indiana University's campus-wide ChatGPT rollout, why AI holdouts forfeit their seat at the table, and why K-12 bans fail like abstinence-only everything.
 
