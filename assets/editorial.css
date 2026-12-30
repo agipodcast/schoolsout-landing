@@ -1,0 +1,40 @@
+/* The radio-journal homepage is the design authority for these public landing pages. */
+.editorial{--signal:var(--accent);--signal-ink:var(--night);--muted:var(--quiet);--line:var(--rule);--bg:var(--night);--bg-2:#151515;--display:Archivo,system-ui,sans-serif;--font:'Public Sans',system-ui,sans-serif}
+.editorial .gear-bar{background:#151515;color:var(--fg);border-bottom:1px solid var(--rule);font-size:.88rem}
+.editorial .broadcast-wide{gap:.55rem 1rem;justify-content:flex-end;font-size:.87rem}
+.editorial .broadcast-wide a[aria-current=page],.editorial .broadcast-mobile a[aria-current=page]{color:var(--accent);font-weight:700}
+.editorial .air section{padding:clamp(28px,5vw,66px) 0;border-top:1px solid var(--rule)}
+.editorial .air section:first-child{border-top:0}
+.editorial .air section>.wrap{width:100%;max-width:none}
+.editorial .editorial-hero{padding-top:clamp(42px,8vw,110px)!important}
+.editorial .editorial-hero h1{font-size:clamp(2.6rem,6.8vw,6.3rem);line-height:1;max-width:18ch;font-weight:900;text-wrap:balance}
+.editorial .editorial-hero .eyebrow{font-size:.82rem;color:var(--accent)}
+.editorial .lede{font-size:clamp(1.02rem,1.6vw,1.3rem);max-width:64ch}
+.editorial .band{background:none;border-inline:0;border-bottom:0}
+.editorial .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem;margin:0;padding:0;list-style:none}
+.editorial .card{background:#111;border:1px solid var(--rule);border-radius:0;box-shadow:none;padding:clamp(20px,3vw,34px);min-width:0}
+.editorial .card h3{font-size:clamp(1.35rem,2.3vw,2.1rem);line-height:1.12;margin:.45rem 0}
+.editorial .card p{color:var(--quiet)}
+.editorial .card small,.editorial .platform{color:var(--accent);font-size:.8rem;letter-spacing:.07em;text-transform:uppercase;font-weight:700}
+.editorial .button{border-radius:0;border:1px solid var(--rule);font-weight:700}
+.editorial .button-signal{background:var(--accent);color:#000;border-color:var(--accent)}
+.editorial .button-signal:hover{color:#000;filter:brightness(1.1)}
+.editorial .button-ghost{background:transparent;color:var(--fg)}
+.editorial .archive h3{line-height:1.15;font-size:clamp(1.25rem,2.6vw,1.75rem)}
+.editorial .archive a{padding-block:1.2rem}
+.editorial #field-notes-signup{scroll-margin-top:1rem}
+.editorial .signup-paper{margin-top:1.25rem;max-width:680px}
+.editorial .site-footer{background:#000}
+.editorial .education-hero{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.editorial .education-hero h1{font-size:clamp(2.3rem,4.6vw,4.9rem);margin-bottom:1.25rem}
+.editorial .education-hero p{margin:.7em 0}
+.editorial .hosts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+.editorial .hosts figure{margin:0}
+.editorial .hosts img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.editorial .hosts figcaption{font-size:.9rem;padding-top:.5rem}
+.editorial .explicit{color:var(--accent)!important;font-weight:700;font-size:.82rem}
+.editorial .context{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1rem,4vw,3rem)}
+.editorial .foot{border-top:1px solid var(--rule);padding:1.5rem 0}
+.editorial .foot nav{display:flex;gap:1rem;flex-wrap:wrap}
+@media(max-width:1080px){.editorial .broadcast-wide{display:none}.editorial .broadcast-mobile{display:block}.editorial .broadcast-mobile nav{position:absolute;right:18px;z-index:10;background:var(--night);border:1px solid var(--rule);padding:1rem;display:grid;gap:.65rem;max-height:70vh;overflow:auto}}
+@media(max-width:720px){.editorial .cards,.editorial .context,.editorial .education-hero{grid-template-columns:1fr}.editorial .hosts{max-width:460px}.editorial .editorial-hero{padding-top:34px!important}.editorial .listen-row{display:block}.editorial .archive a{grid-template-columns:1fr}}

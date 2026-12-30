@@ -1,5 +1,5 @@
 /* Radio journal: a midnight canvas, gold only for action, no gradient. */
-.relaunch{--night:#101933;--accent:#f5b819;--fg:#f8f5ef;--quiet:#c4cee0;--rule:#44516c;background:var(--night);color:var(--fg);font-family:"Public Sans",system-ui,sans-serif;line-height:1.55;margin:0}
+.relaunch{--night:#000000;--accent:#f5b819;--fg:#f8f5ef;--quiet:#c4cee0;--rule:#444444;background:var(--night);color:var(--fg);font-family:"Public Sans",system-ui,sans-serif;line-height:1.55;margin:0}
 .relaunch h1,.relaunch h2,.relaunch h3,.wordmark{font-family:Archivo,system-ui,sans-serif;color:var(--fg);letter-spacing:-.035em}
 .relaunch a{color:inherit;text-underline-offset:.24em}.relaunch a:hover{color:var(--accent)}
 .relaunch :focus-visible{outline:3px solid var(--accent);outline-offset:4px}
@@ -35,14 +35,14 @@
 .relaunch .skip:focus{background:var(--accent);color:var(--night)}
 
 /* One full-bleed episode poster, then a compact host credit strip. */
-.relaunch .lead-episode{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1fr);align-items:end;min-height:min(660px,75vh);margin:clamp(14px,3vw,40px) 0 0;padding:clamp(20px,4vw,64px);overflow:hidden;background:#080f24;border-bottom:1px solid var(--rule)}
+.relaunch .lead-episode{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1fr);align-items:end;min-height:min(660px,75vh);margin:clamp(14px,3vw,40px) 0 0;padding:clamp(20px,4vw,64px);overflow:hidden;background:#000000;border-bottom:1px solid var(--rule)}
 .poster-copy{z-index:1;max-width:min(70%,820px);align-self:end}
 .poster-masthead{color:var(--fg);font:800 clamp(.85rem,1.1vw,1.08rem)/1 Archivo,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;margin:0 0 1rem}
 .lead-copy h1{font-size:clamp(2.5rem,6.2vw,6.8rem);text-wrap:balance;margin:.16em 0 .27em}
 .lead-copy>p:not(.air-date){color:var(--fg);max-width:35ch}
 .relaunch .episode-art{z-index:-2;position:absolute;right:0;inset-block:0;width:63%;max-width:none;border:0}
 .relaunch .episode-art img{height:100%;aspect-ratio:auto;object-position:center 43%;object-fit:cover}
-.relaunch .lead-episode::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#080f24 0%,#080f24 29%,rgba(8,15,36,.86) 43%,rgba(8,15,36,.31) 71%,transparent 100%)}
+.relaunch .lead-episode::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#000000 0%,#000000 29%,rgba(0,0,0,.86) 43%,rgba(0,0,0,.31) 71%,transparent 100%)}
 .relaunch .radio-hosts article{display:grid;grid-template-columns:clamp(85px,10vw,156px) 1fr;gap:clamp(.75rem,2.2vw,2rem);align-items:center;padding:.9rem 0 0}
 .radio-hosts img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
 .radio-hosts .host-role{margin:0 0 .3rem}.radio-hosts article p{max-width:38ch}
@@ -51,10 +51,10 @@
  .relaunch .lead-episode{min-height:0;margin-inline:calc(-1 * clamp(18px,5vw,76px));padding:160px clamp(18px,5vw,76px) 26px}
  .relaunch .episode-art{width:100%;height:330px;left:0;right:auto;bottom:auto}
  .relaunch .episode-art img{object-position:63% 37%}
- .relaunch .lead-episode::after{background:linear-gradient(180deg,rgba(8,15,36,.14) 0,rgba(8,15,36,.73) 170px,#080f24 325px)}
+ .relaunch .lead-episode::after{background:linear-gradient(180deg,rgba(0,0,0,.14) 0,rgba(0,0,0,.73) 170px,#000000 325px)}
  .poster-copy{max-width:100%;width:100%;align-self:end}
  .lead-copy h1{font-size:clamp(2.25rem,9.8vw,4.3rem)}
 }
 .relaunch .air .lead-episode{padding:clamp(24px,4vw,60px)}
 @media(max-width:700px){.relaunch .air .lead-episode{padding:132px clamp(18px,5vw,76px) 27px}}
-.signup-paper{background:#faf9f4;color:#101933;padding:clamp(16px,2.5vw,32px);min-width:0}.signup-paper a{color:#254f87}.signup-paper iframe{max-width:100%}
+.signup-paper{background:#faf9f4;color:#000000;padding:clamp(16px,2.5vw,32px);min-width:0}.signup-paper a{color:#254f87}.signup-paper iframe{max-width:100%}

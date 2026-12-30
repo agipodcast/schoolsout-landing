@@ -1,8 +1,8 @@
 /* Shared 2027 chrome for pages that keep their own article layout. */
 :root {
-  --navy: #090b10;
-  --navy-soft: #12151c;
-  --navy-card: #171b24;
+  --navy: #000000;
+  --navy-soft: #151515;
+  --navy-card: #191919;
   --gold: #e2ff4d;
   --gold-soft: #f3ffb0;
   --cream: #f6f3ea;
@@ -12,7 +12,7 @@
 }
 body {
   font-family: "Outfit", system-ui, sans-serif;
-  background: #090b10 !important;
+  background: #000000 !important;
   color: #f6f3ea;
 }
 h1, h2, h3, .ep-title, .brand, .brand strong {
@@ -23,7 +23,7 @@ h1, h2, h3, .ep-title, .brand, .brand strong {
   position: sticky;
   top: 0;
   z-index: 30;
-  background: rgba(9, 11, 16, 0.92) !important;
+  background: rgba(0, 0, 0, 0.92) !important;
   backdrop-filter: blur(16px);
   border-bottom: 1px solid rgba(246, 243, 234, 0.14) !important;
 }
