@@ -3,8 +3,14 @@
   "description": "A weekly companion to AGI Podcast. Practical signals, questions, and opportunities from the edge of school and work.",
   "url": "https://agipodcast.ai/field-notes",
   "author": "Jason Padgett",
-  "updated": "2026-12-04",
+  "updated": "2026-12-29",
   "issues": [
+    {
+      "title": "Spec First. Build Second. Check Your Work.",
+      "url": "https://agipodcast.ai/field-notes/spec-first-build-second-check-your-work/",
+      "date": "2026-12-29",
+      "description": "Spec first, build second, check your work. A classroom sequence from teaching the AI Merit Badge at Purdue."
+    },
     {
       "title": "Keep the hint in the record",
       "url": "https://agipodcast.ai/field-notes/keep-the-hint-in-the-record/",
