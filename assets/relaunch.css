@@ -27,6 +27,14 @@
 .relaunch #listen .wrap{width:100%;max-width:none}.relaunch #listen{scroll-margin-top:20px}
 .relaunch #listen .button{background:none;border:1px solid var(--rule);color:var(--fg);border-radius:0}
 .relaunch #listen .eyebrow{color:var(--accent)}.relaunch .gear-line{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap}
+.relaunch #heartland .eyebrow{color:var(--accent)}
+.relaunch .heartland{border:0;background:transparent;padding:0}
+.relaunch .heartland h2{max-width:18ch}
+.relaunch .heartland-tagline{font-family:Archivo,system-ui,sans-serif;color:var(--accent);letter-spacing:-.035em}
+.relaunch .heartland .lede{color:var(--quiet);font-size:clamp(1.05rem,1.6vw,1.25rem);max-width:46ch}
+.relaunch .heartland .button-signal{background:var(--accent);color:#000;border-color:var(--accent);border-radius:0}
+.relaunch .heartland .button-signal:hover{color:#000;filter:brightness(1.1);transform:none}
+.relaunch .heartland-url a{color:var(--accent)}
 .broadcast-footer{border-top:1px solid var(--rule);border-bottom:0;min-height:84px}
 .episode-archive .site-header,.episode-archive .ep-card,.episode-archive .ep-card.featured{background:var(--night);border-radius:0;box-shadow:none}.episode-archive .ep-grid{grid-template-columns:1fr}
 .episode-archive .page-head{text-align:left;margin-left:0}.episode-archive .live-archive{padding:1em 0 2em}.episode-archive .ep-date,.episode-archive .section-label{color:var(--accent)}
