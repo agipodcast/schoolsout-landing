@@ -55,4 +55,4 @@ The full path list is `REDIRECTS.md`.
 
 ## 5. Heartland teaser, separate from DNS
 
-The homepage section "The Vibe Coder's Guide to the Heartland" is hidden. On Christmas, edit `index.html`: on the `<html>` tag, change `data-heartland="off"` to `data-heartland="on"`. That is the only switch. Redeploy. No DNS change.
+The homepage section "The Vibe Coder's Guide to the Hoosier Heartland" is public. `index.html` sets `data-heartland="on"` on the `<html>` tag, which is the only switch that reveals `#heartland`. The section links to `https://vibecoder.agipodcast.ai/`. No DNS change.
